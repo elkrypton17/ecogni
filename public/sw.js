@@ -1,5 +1,5 @@
 // Keeps the app itself on the device so it opens without internet. Lessons are stored separately, when a student downloads a course.
-const V = 'ecogni-2', SHELL = ['/', '/app.css', '/app.js', '/core.js', '/tutor.js', '/staff.js', '/voice.js', '/supabase.js', '/catalogue.json', '/icon.svg', '/app.webmanifest'];
+const V = 'ecogni-3', SHELL = ['/', '/app.css', '/app.js', '/core.js', '/tutor.js', '/staff.js', '/voice.js', '/supabase.js', '/catalogue.json', '/icon.svg', '/app.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

@@ -10,6 +10,6 @@ export default wrap(async req => {
     if (!w.running) { const run = crypto.randomUUID(); await set({ running: true, run, cap_credits: start, spent_credits: 0, fails: {}, note: '', beat: new Date().toISOString() }); try { await kick(new URL(req.url).origin, run); } catch (e) { await set({ running: false, note: 'error' }); throw e; } }
   }
   w = await state(); const q = await queue(w.fails);
-  return ok({ running: w.running, cap: +w.cap_credits, spent: +w.spent_credits, all: +w.total_credits, written: w.written, note: w.note, total: q.total, left: q.left, skipped: q.left - q.todo.length });
+  return ok({ running: w.running, cap: +w.cap_credits, spent: +w.spent_credits, all: +w.total_credits, written: w.written, note: w.note, total: q.total, left: q.left, skipped: q.skipped });
 });
 export const config = { path: '/api/writer', method: 'POST' };

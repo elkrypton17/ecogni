@@ -1,12 +1,12 @@
 // Writes lessons ahead of time: draft, then a second pass that looks for mistakes, then save. Students never trigger this.
 import Anthropic from '@anthropic-ai/sdk';
 import { db, rpc } from './core.mjs';
-import { MODEL, TOOL, WRITER, CHECKER, FIX, progs } from './prompts.mjs';
+import { MODEL, TOOL, WRITER, CHECKER, FIX, PLAN, PLANNER, progs } from './prompts.mjs';
 const str = (x, n) => typeof x === 'string' ? x.trim().slice(0, n) : '';
 export function clean(x) {
   const body = str(x?.body, 30000), checks = (Array.isArray(x?.checks) ? x.checks : []).map(c => [str(c?.question, 600), [c?.correct, ...(Array.isArray(c?.wrong) ? c.wrong : [])].map(o => str(o, 300)), str(c?.why, 600)]).filter(([q, o, w]) => q && w && o.length === 4 && o.every(Boolean) && new Set(o).size === 4);
   const terms = (Array.isArray(x?.terms) ? x.terms : []).map(t => [str(t?.term, 100), str(t?.meaning, 400)]).filter(t => t[0] && t[1]), cards = (Array.isArray(x?.cards) ? x.cards : []).map(t => [str(t?.front, 300), str(t?.back, 500)]).filter(t => t[0] && t[1]);
-  if (body.split(/\s+/).length < 450 || checks.length < 4 || cards.length < 4) return null;
+  if (body.split(/\s+/).length < 600 || checks.length < 4 || cards.length < 4) return null;
   return { goal: str(x.goal, 300), body, terms, checks, cards };
 }
 /* applies the checker's corrections; a correction that does not match the text exactly means the lesson is written again */
@@ -28,20 +28,33 @@ export async function writeOne(c, n) {
     await db('lessons?on_conflict=course_id,n', { method: 'POST', prefer: 'resolution=ignore-duplicates', body: { course_id: c.id, n, title: c.topics[n], source: 'ai', ...o } }); return { credits };
   } catch (e) { return { credits, error: e }; }
 }
+/* turns a course's 8 units into 24 lesson titles; only for courses that have no lessons yet */
+export function tidy(x, units) {
+  const u = Array.isArray(x?.units) ? x.units : [], k = u.flatMap(y => Array.isArray(y?.lessons) ? y.lessons.map(t => str(t, 110).replace(/\.$/, '')) : []);
+  return u.length === units.length && u.every(y => y?.lessons?.length === 3) && k.every(t => t.length > 3) && new Set(k.map(t => t.toLowerCase())).size === k.length ? { topics: k, units: units.map((t, i) => ({ t, from: i * 3, to: i * 3 + 3 })) } : null;
+}
+export async function planOne(c) {
+  let credits = 0;
+  try {
+    const p = tidy(await use(PLANNER, PLAN, `Programme: ${progs(c.programmes)}\nLevel: ${c.level}\nCourse: ${c.title}. ${c.blurb}\nUnits:\n${c.topics.map((t, i) => `${i + 1}. ${t}`).join('\n')}`, 2500, x => { credits += x; }), c.topics); if (!p) throw new Error('unusable plan');
+    const [r] = await db(`courses?id=eq.${c.id}&planned=is.false&written=eq.{}`, { method: 'PATCH', prefer: 'return=representation', body: { ...p, planned: true } }); if (!r) throw new Error('plan not saved'); return { credits, plan: p };
+  } catch (e) { return { credits, error: e }; }
+}
 /* whole courses at a time: first the ones that serve most programmes, then by level */
 export async function queue(fails = {}) {
-  const cs = await db('courses?published=is.true&select=id,title,programmes,level,blurb,topics,written&limit=1000'); cs.sort((a, b) => (b.written.length > 0) - (a.written.length > 0) || b.programmes.length - a.programmes.length || a.level - b.level || a.id.localeCompare(b.id));
-  const all = cs.flatMap(c => c.topics.map((_, n) => ({ c, n })).filter(x => !c.written.includes(x.n))); return { total: cs.reduce((a, c) => a + c.topics.length, 0), left: all.length, todo: all.filter(x => (fails[x.c.id + '/' + x.n] || 0) < 3) };
+  const cs = await db('courses?published=is.true&select=id,title,programmes,level,blurb,topics,written,planned&limit=1000'); cs.sort((a, b) => (b.written.length > 0) - (a.written.length > 0) || b.programmes.length - a.programmes.length || a.level - b.level || a.id.localeCompare(b.id));
+  const all = cs.flatMap(c => !c.planned ? [{ c, n: 'plan' }] : c.topics.map((_, n) => ({ c, n })).filter(x => !c.written.includes(x.n))), size = c => c.planned ? c.topics.length : c.topics.length * 3, many = l => l.reduce((a, x) => a + (x.n === 'plan' ? size(x.c) : 1), 0), todo = all.filter(x => (fails[x.c.id + '/' + x.n] || 0) < 3);
+  return { total: cs.reduce((a, c) => a + size(c), 0), left: many(all), skipped: many(all) - many(todo), todo };
 }
 export const state = async () => (await db('writer?id=is.true'))[0];
 export const set = (body, q = '') => db('writer?id=is.true' + q, { method: 'PATCH', prefer: 'return=representation', body });
 export const kick = async (origin, run) => { const r = await fetch(origin + '/api/writer-run', { method: 'POST', headers: { 'x-run': run } }); if (!r.ok) throw new Error('writer did not start ' + r.status); };
-export async function work(run, ms = 11.5 * 6e4, wide = 8) {
+export async function work(run, ms = 11.5 * 6e4, wide = 24) {
   const next = crypto.randomUUID(), [w] = await set({ run: next, beat: new Date().toISOString() }, `&run=eq.${run}&running=is.true`); if (!w) return null; // another copy already took over
   const { todo } = await queue(w.fails), end = Date.now() + ms; let go = w.spent_credits < w.cap_credits, stop = '', bad = 0, used = +w.spent_credits, busy = 0; const room = .9; // credits held back for each lesson still being written
-  const one = async () => { while (go && !stop && Date.now() < end) { if (used + (busy + 1) * room > w.cap_credits) { if (!busy) go = false; return; } const x = todo.shift(); if (!x) return; busy++; const k = x.c.id + '/' + x.n, r = await writeOne(x.c, x.n); busy--; used += r.credits; const s = r.error?.status;
-    if (s === 402 || s === 401 || s === 403) stop = 'credits'; const wait = s === 429 || s >= 500; if (r.error) { console.error(k, String(r.error.message).slice(0, 200)); if (++bad >= 25) stop ||= wait ? 'busy' : 'error'; } else bad = 0;
-    if (!await rpc('writer_add', { credits: +r.credits.toFixed(4), saved: r.error ? 0 : 1, failed: r.error && !s ? k : null })) go = false;
+  const one = async () => { while (go && !stop && Date.now() < end) { if (used + (busy + 1) * room > w.cap_credits) { if (!busy) go = false; if (!busy || used + room > w.cap_credits) return; await new Promise(f => setTimeout(f, 200)); continue; } const x = todo.shift(); if (!x) { if (!busy) return; await new Promise(f => setTimeout(f, 200)); continue; } busy++; const k = x.c.id + '/' + x.n, plan = x.n === 'plan', r = plan ? await planOne(x.c) : await writeOne(x.c, x.n); busy--; if (r.plan) { Object.assign(x.c, r.plan); todo.unshift(...r.plan.topics.map((_, n) => ({ c: x.c, n }))); } used += r.credits; const net = /Connection|Timeout/.test(r.error?.constructor?.name || ''), s = r.error?.status || (net ? 503 : 0);
+    if (s === 402 || s === 401 || s === 403) stop = 'credits'; const wait = s === 429 || s >= 500; if (r.error) { console.error(k, String(r.error.message).slice(0, 200)); if (++bad >= (wait ? 400 : 25)) stop ||= wait ? 'busy' : 'error'; } else bad = 0;
+    if (!await rpc('writer_add', { credits: +r.credits.toFixed(4), saved: r.error || plan ? 0 : 1, failed: r.error && !s ? k : null })) go = false;
     if (wait && !stop) { todo.unshift(x); await new Promise(f => setTimeout(f, work.pause ?? 20000)); } else if (r.error && !s) todo.push(x); } };
   // a lesson that failed goes to the back of the queue, and is given up after three tries
   const tries = { ...w.fails }, push = todo.push.bind(todo); todo.push = x => { const k = x.c.id + '/' + x.n; tries[k] = (tries[k] || 0) + 1; return tries[k] < 3 ? push(x) : 0; };

@@ -30,11 +30,19 @@ export function md(src) {
 export let C = [], settings = { free_for_all: true, free_lessons: 2 };
 const byId = new Map(); export const course = id => byId.get(id);
 const index = () => { byId.clear(); C.forEach(c => byId.set(c.id, c)); };
-export async function loadCatalogue() { C = await (await fetch('/catalogue.json')).json(); C.forEach(c => { c.on = new Set(Array.from({ length: c.w || 0 }, (_, i) => i)); c.ok = new Set(); }); index(); }
+export async function loadCatalogue() { C = await (await fetch('/catalogue.json')).json(); C.forEach(c => { c.on = new Set(c.w || []); c.ok = new Set(); }); index();
+  try { for (const k of Object.keys(localStorage)) if (k.startsWith('ecogni-k:')) { const c = byId.get(k.slice(9)), x = JSON.parse(localStorage.getItem(k)); if (c && Array.isArray(x?.k)) { c.k = x.k; c.u = x.u; c.n = 0; } } } catch { }
+}
+export const size = c => Math.max(c.k.length, c.n || 0);
+/* the full lesson list of a course is fetched the first time it is opened, then kept on the device */
+export async function ensure(c) {
+  if (!c.n || !navigator.onLine) return; const { data } = await sb.from('courses').select('topics,units,planned').eq('id', c.id).maybeSingle();
+  if (data?.planned) { c.k = data.topics; c.u = data.units; c.n = 0; try { localStorage.setItem('ecogni-k:' + c.id, JSON.stringify({ k: c.k, u: c.u })); } catch { } }
+}
 export async function refresh() {
   const [a, b, s] = await Promise.all([sb.from('courses').select('id,written,reviewed').neq('written', '{}').limit(1000), sb.from('courses').select('id,title,programmes,level,blurb,topics,written,reviewed').gt('updated_at', '2026-01-02').limit(1000), sb.from('settings').select('free_for_all,free_lessons').maybeSingle()]);
   if (s.data) settings = s.data;
-  for (const r of b.data || []) { let c = course(r.id); if (!c) { c = { id: r.id, on: new Set(), ok: new Set() }; C.push(c); byId.set(r.id, c); } Object.assign(c, { t: r.title, p: r.programmes.join(''), l: r.level, b: r.blurb, k: r.topics }); }
+  for (const r of b.data || []) { let c = course(r.id); if (!c) { c = { id: r.id, on: new Set(), ok: new Set() }; C.push(c); byId.set(r.id, c); } Object.assign(c, { t: r.title, p: r.programmes.join(''), l: r.level, b: r.blurb, k: r.topics, u: [], n: 0 }); }
   for (const r of [...a.data || [], ...b.data || []]) { const c = course(r.id); if (c) { c.on = new Set(r.written); c.ok = new Set(r.reviewed); } }
 }
 const words = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9+# ]/g, ' ').split(/\s+/).filter(Boolean);
@@ -101,7 +109,7 @@ let pt; const later = () => { save(); clearTimeout(pt); pt = setTimeout(push, 15
 export const setDone = (c, n, v) => { const q = c + '/' + n; if (v) S.done[q] = Date.now(); else delete S.done[q]; S.out['d:' + q] = v ? Date.now() : 0; later(); };
 export const setCard = (k, b, d) => { S.cards[k] = { b, d }; S.out['c:' + k] = Date.now(); later(); };
 export const addExam = (c, s, n) => { S.exams.unshift({ c, s, n, t: Date.now(), ...(me.user ? { local: 1 } : {}) }); later(); };
-export const doneIn = c => c.k.filter((_, i) => S.done[c.id + '/' + i]).length;
+export const doneIn = c => { let n = 0; for (let i = size(c); i--;) if (S.done[c.id + '/' + i]) n++; return n; };
 export const canRead = n => settings.free_for_all || n < settings.free_lessons || staff() || (me.sub && Date.parse(me.sub.ends_at) > Date.now());
 export const WHY = { offline: 'You are offline and this lesson is not on your device yet. Connect once to open it, or download the whole course.', signin: 'Please sign in to continue.', plan: 'This lesson is part of a paid plan.', soon: 'This lesson is still being prepared. Please check back soon.', limit: 'You have reached today\'s limit. It resets at midnight.', busy: 'The AI is busy right now. Please try again in a few minutes.', ai: 'The AI could not finish this just now. Please try again.', setup: 'Ecogni is still being set up. Please check back soon.', missing: 'This is not available yet.', payments: 'Payments are not open yet.', payment: 'The payment service did not answer. You have not been charged. Please try again.', error: 'Something went wrong. Please try again.' };
 export const why = e => WHY[e?.code] || WHY.error;
