@@ -22,7 +22,7 @@ function home() {
 ${lc && lc.k[ln] ? `<section class="wrap" style="padding-top:28px"><div class="panel on-white rowline" style="border:0"><div><p class="small dim">Continue</p><h3>${esc(lc.k[ln])}</h3><p class="dim small">${esc(lc.t)}</p></div><a class="btn" href="#l/${S.last}">Continue</a></div></section>` : ''}
 ${due ? `<section class="wrap" style="padding-top:14px"><div class="panel on-white rowline" style="border:0"><div><h3>${due} ${due === 1 ? 'flashcard is' : 'flashcards are'} due</h3><p class="dim small">A few minutes now saves hours later.</p></div><a class="btn alt" href="#review">Review</a></div></section>` : ''}
 <section class="wrap band"><div class="progs">${(p ? p + P.replace(p, '') : P).split('').map(prog).join('')}</div></section>
-<section class="soft"><div class="wrap band"><h2>Built for how you study</h2><div class="stats"><div><b>${C.length}</b>courses</div><div><b>${n.toLocaleString()}</b>lessons outlined</div><div><b>${C.reduce((a, c) => a + c.on.size, 0).toLocaleString()}</b>ready to read now</div><div><b>5</b>programmes</div></div><p class="dim" style="margin-top:26px;max-width:42em">When you open a lesson nobody has read yet, AI writes it, usually within a minute, and saves it for everyone. Each lesson shows whether a lecturer has reviewed it.</p></div></section>`;
+<section class="soft"><div class="wrap band"><h2>Built for how you study</h2><div class="stats"><div><b>${C.length}</b>courses</div><div><b>${n.toLocaleString()}</b>lessons outlined</div><div><b>${C.reduce((a, c) => a + c.on.size, 0).toLocaleString()}</b>ready to read now</div><div><b>5</b>programmes</div></div><p class="dim" style="margin-top:26px;max-width:42em">Read or listen, test yourself, then ask the tutor about anything that is not clear. Every lesson shows whether a lecturer has reviewed it.</p></div></section>`;
 }
 let filt = { q: '', p: '', l: '', show: 40 };
 function list(p) {
@@ -35,8 +35,8 @@ const TABS = c => [['', 'Lessons'], ['cards', 'Flashcards'], ['exam', 'Exam'], .
 const shell = (c, tab, body) => `<section class="chead" data-p="${c.p[0]}"><div class="wrap"><a href="#p/${c.p[0]}">${PROG[c.p[0]]}</a><h1>${esc(c.t)}</h1>${tab ? '' : `<p>${esc(c.b)}</p>${bar(pct(c))}<p class="small" style="font-size:15px">Level ${c.l} · ${doneIn(c)} of ${c.k.length} lessons finished</p>`}</div></section><div class="wrap"><nav class="seg" aria-label="Course">${TABS(c).map(([k, n]) => `<a href="#c/${c.id}${k ? '/' + k : ''}" ${k === tab ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav></div>${body}`;
 function coursePage(c) {
   const off = S.off[c.id], n = c.on.size;
-  const li = (t, i) => { const d = S.done[c.id + '/' + i]; return `<li><a href="#l/${c.id}/${i}"><span class="tick ${d ? 'ok' : ''}">${d ? '✓' : i + 1}</span><span><h3>${esc(t)}</h3></span><span class="tag ${c.ok.has(i) ? 'on' : ''}">${!canRead(i) ? 'Paid' : c.ok.has(i) ? 'Reviewed' : c.on.has(i) ? 'Ready' : ''}</span></a></li>`; };
-  return shell(c, '', `<section class="wrap band narrow" style="padding-top:18px"><ul class="list">${c.k.map(li).join('')}</ul><div class="panel on-white rowline" style="border:0;margin-top:28px"><div><h3>Study offline</h3><p class="dim small">${off ? `${off.n} lessons saved on this device.` : n ? `Save the ${n} finished ${n === 1 ? 'lesson' : 'lessons'} on this device.` : 'Open a lesson first. Finished lessons can then be saved here.'}</p></div>${n ? `<button class="btn alt" data-act="download">${off ? 'Update' : 'Download'}</button>` : ''}</div></section>`);
+  const li = (t, i) => { const d = S.done[c.id + '/' + i]; return `<li><a href="#l/${c.id}/${i}"><span class="tick ${d ? 'ok' : ''}">${d ? '✓' : i + 1}</span><span><h3>${esc(t)}</h3></span><span class="tag ${c.ok.has(i) ? 'on' : ''}">${!canRead(i) ? 'Paid' : c.ok.has(i) ? 'Reviewed' : c.on.has(i) ? '' : 'Coming soon'}</span></a></li>`; };
+  return shell(c, '', `<section class="wrap band narrow" style="padding-top:18px"><ul class="list">${c.k.map(li).join('')}</ul><div class="panel on-white rowline" style="border:0;margin-top:28px"><div><h3>Study offline</h3><p class="dim small">${off ? `${off.n} lessons saved on this device.` : n ? `Save the ${n} finished ${n === 1 ? 'lesson' : 'lessons'} on this device.` : 'This course is still being prepared.'}</p></div>${n ? `<button class="btn alt" data-act="download">${off ? 'Update' : 'Download'}</button>` : ''}</div></section>`);
 }
 let cur = null, tick = 0; const picks = {};
 async function lessonPage(c, n) {
@@ -45,8 +45,8 @@ async function lessonPage(c, n) {
   if (!me.user) return frame(`<h1>${esc(c.k[n])}</h1><p class="goal" style="margin-bottom:22px">Create a free account to read lessons and keep your progress.</p><div class="row"><a class="btn" href="#join">Create a free account</a><a class="btn alt" href="#signin">Sign in</a></div>`);
   if (!canRead(n)) return frame(`<h1>${esc(c.k[n])}</h1><p class="goal" style="margin-bottom:22px">The first ${settings.free_lessons} lessons of every course are free. A plan opens the rest.</p><a class="btn" href="#plans">See plans</a>`);
   frame('<p class="dim" role="status" style="margin-top:20px">Loading…</p>'); let l;
-  try { l = await getLesson(c.id, n, () => frame(`<div class="writing" role="status"><span class="orbdot"></span><h2>You are the first to open this lesson</h2><p class="dim">AI is writing it now. This usually takes less than a minute, and then it is ready for everyone.</p></div>`)); }
-  catch (e) { return frame(`<h1>${esc(c.k[n])}</h1><p class="goal" style="margin-bottom:22px">${why(e)}</p>${e?.code === 'plan' ? '<a class="btn" href="#plans">See plans</a>' : '<button class="btn" data-act="retry">Try again</button>'}`); }
+  try { l = await getLesson(c.id, n); }
+  catch (e) { return frame(`<h1>${esc(c.k[n])}</h1><p class="goal" style="margin-bottom:22px">${why(e)}</p>${e?.code === 'soon' ? `<a class="btn" href="#c/${c.id}">Back to the course</a>` : '<button class="btn" data-act="retry">Try again</button>'}`); }
   if (id !== tick) return; cur = { c, n, l }; S.last = c.id + '/' + n; save(); const done = S.done[S.last], rev = l.status === 'reviewed';
   frame(`<h1>${esc(l.title)}</h1><p class="goal">${esc(l.goal)}</p><div class="row" style="margin-top:14px"><span class="dim small">${l.minutes} min read</span><button class="chip" id="listen" data-act="listen" ${window.VOICE?.tts ? '' : 'hidden'}>Listen</button><button class="chip" data-act="tutor">Ask the tutor</button></div>
 <p class="status ${rev ? 'ok' : ''}">${rev ? 'Reviewed by a lecturer.' : `Not yet reviewed by a lecturer. ${l.source === 'ai' ? 'AI wrote this lesson, so check important points against your textbook or national guidelines.' : 'Check important points against your textbook or national guidelines.'}`}</p>
@@ -66,7 +66,7 @@ const cardsOf = ls => ls.flatMap(l => l.cards.map(([a, b], i) => ({ a, b, k: `${
 const isDue = c => (S.cards[c.k]?.d || 0) <= Date.now();
 async function cardsPage(c) {
   const id = ++tick; setContext(c); const ls = me.user ? await getAll(c.id) : []; if (id !== tick) return; const all = cardsOf(ls);
-  main.innerHTML = shell(c, 'cards', `<section class="wrap band narrow" id="deck">${all.length ? '' : `<p class="dim">${me.user ? 'Flashcards appear as soon as a lesson in this course has been opened.' : 'Sign in to use flashcards.'}</p><p style="margin-top:18px"><a class="btn" href="#${me.user ? 'l/' + c.id + '/0' : 'signin'}">${me.user ? 'Open the first lesson' : 'Sign in'}</a></p>`}</section>`);
+  main.innerHTML = shell(c, 'cards', `<section class="wrap band narrow" id="deck">${all.length ? '' : `<p class="dim">${me.user ? 'Flashcards appear when the first lessons in this course are ready.' : 'Sign in to use flashcards.'}</p><p style="margin-top:18px"><a class="btn" href="#${me.user ? 'c/' + c.id : 'signin'}">${me.user ? 'Back to the course' : 'Sign in'}</a></p>`}</section>`);
   if (all.length) start(all, all.filter(isDue).slice(0, 20));
 }
 async function review() {
@@ -136,9 +136,8 @@ async function plansPage() {
   main.innerHTML = `<section class="wrap band"><div class="head"><h1>Plans</h1><p class="dim">${settings.free_for_all ? 'Everything on Ecogni is free right now.' : `The first ${settings.free_lessons} lessons of every course are always free. A plan opens everything.`}</p></div>${settings.free_for_all ? '' : data?.length ? `<div class="plans">${data.map(p => `<div class="panel on-white"><h3>${esc(p.name)}</h3><p class="price">GH₵ ${(p.price_pesewas / 100).toFixed(p.price_pesewas % 100 ? 2 : 0)}</p><p class="dim" style="margin-bottom:20px">${p.days} days of every course</p>${me.user ? `<button class="btn" data-plan="${esc(p.id)}">Pay with MoMo or card</button>` : '<a class="btn" href="#join">Join first</a>'}</div>`).join('')}</div><p class="small dim" style="margin-top:20px">One payment. It does not renew by itself. Payments are handled by Paystack.</p>` : '<p>Plans will appear here soon.</p>'}</section>`;
 }
 const about = () => `<section class="wrap band narrow"><h1>How our lessons are written and checked</h1><div style="margin-top:22px">${md(`The course list follows subjects commonly taught at universities and training colleges in Ghana. It is not the official curriculum of any one school, so always follow your own course outline.
-## Three kinds of lesson
-- **Written for Ecogni.** Prepared in advance with the help of AI, for our main courses.
-- **Written on demand.** When a student opens a lesson that nobody has read, AI writes it once and it is saved for everyone.
+## Who writes the lessons
+- **AI writes them in advance.** Each lesson is written and saved before you open it, and most then pass a second AI check for mistakes. Everyone reads the same lesson.
 - **Edited by a lecturer.** Lecturers can correct any lesson in their programme.
 ## What "Reviewed" means
 A lesson shows **Reviewed** only after a lecturer on Ecogni has read and approved it. Until then it says it has not been reviewed. AI can be wrong, even when it sounds sure.

@@ -53,12 +53,11 @@ const COLS = 'course_id,n,title,minutes,goal,body,terms,checks,cards,source,stat
 const api = async (path, body, opt = {}) => { const { data } = await sb.auth.getSession(); return fetch('/api/' + path, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(data.session ? { Authorization: 'Bearer ' + data.session.access_token } : {}) }, body: JSON.stringify(body), ...opt }); };
 export const call = async (path, body) => { let r, j; try { r = await api(path, body); j = await r.json(); } catch { throw { code: 'offline' }; } if (!r.ok || j.error) throw { code: j?.error || 'error' }; return j; };
 export { api };
-/* returns the lesson from the database, or from this device when there is no connection; onWrite runs if AI must write it */
-export async function getLesson(c, n, onWrite) {
+/* returns the finished lesson from the database, or from this device when there is no connection */
+export async function getLesson(c, n) {
   const local = await store('readonly', s => s.get(lk(c, n))); if (!navigator.onLine && local) return local;
   const { data, error } = await sb.from('lessons').select(COLS).eq('course_id', c).eq('n', n).maybeSingle();
-  if (data) { keep([data]); return data; } if (error && local) return local; if (error) throw { code: navigator.onLine ? 'error' : 'offline' };
-  onWrite?.(); const { lesson } = await call('lesson', { course: c, n }); keep([lesson]); course(c)?.on.add(n); return lesson;
+  if (data) { keep([data]); return data; } if (error && local) return local; throw { code: error ? navigator.onLine ? 'error' : 'offline' : 'soon' };
 }
 export async function getAll(c) {
   if (navigator.onLine) { const { data } = await sb.from('lessons').select(COLS).eq('course_id', c).order('n'); if (data?.length) { await keep(data); return data; } }
@@ -104,5 +103,5 @@ export const setCard = (k, b, d) => { S.cards[k] = { b, d }; S.out['c:' + k] = D
 export const addExam = (c, s, n) => { S.exams.unshift({ c, s, n, t: Date.now(), ...(me.user ? { local: 1 } : {}) }); later(); };
 export const doneIn = c => c.k.filter((_, i) => S.done[c.id + '/' + i]).length;
 export const canRead = n => settings.free_for_all || n < settings.free_lessons || staff() || (me.sub && Date.parse(me.sub.ends_at) > Date.now());
-export const WHY = { offline: 'You are offline and this lesson is not on your device yet. Connect once to open it, or download the whole course.', signin: 'Please sign in to continue.', plan: 'This lesson is part of a paid plan.', limit: 'You have reached today\'s limit for new AI work. It resets at midnight. Finished lessons still open.', busy: 'The AI is busy right now. Please try again in a few minutes.', ai: 'The AI could not finish this just now. Please try again.', setup: 'Ecogni is still being set up. Please check back soon.', missing: 'This is not available yet.', payments: 'Payments are not open yet.', payment: 'The payment service did not answer. You have not been charged. Please try again.', error: 'Something went wrong. Please try again.' };
+export const WHY = { offline: 'You are offline and this lesson is not on your device yet. Connect once to open it, or download the whole course.', signin: 'Please sign in to continue.', plan: 'This lesson is part of a paid plan.', soon: 'This lesson is still being prepared. Please check back soon.', limit: 'You have reached today\'s limit. It resets at midnight.', busy: 'The AI is busy right now. Please try again in a few minutes.', ai: 'The AI could not finish this just now. Please try again.', setup: 'Ecogni is still being set up. Please check back soon.', missing: 'This is not available yet.', payments: 'Payments are not open yet.', payment: 'The payment service did not answer. You have not been charged. Please try again.', error: 'Something went wrong. Please try again.' };
 export const why = e => WHY[e?.code] || WHY.error;

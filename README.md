@@ -1,5 +1,5 @@
 # Ecogni
-Study site for students in Ghana: 513 courses in five programmes, with accounts, an AI lesson writer and tutor, flashcards, exams, offline lessons, a lecturer and admin area, and paid plans.
+Study site for students in Ghana: 513 courses in five programmes, with accounts, AI-written lessons prepared in advance, an AI tutor, flashcards, exams, offline lessons, a lecturer and admin area, and paid plans.
 
 - `public/` the site (no build step). `netlify/functions/` the server side. `supabase/migrations/` the database.
 - `catalogue/` course outlines and `content/` finished lessons. The combined files are already built, so there is nothing to run. `build-content.mjs` also needs the Synapse source folder as its argument.
