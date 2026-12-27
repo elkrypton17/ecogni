@@ -1,0 +1,122 @@
+#C
+100|Introduction to Computer Science|What computers do and how computer scientists think.|History and ideas;Computational thinking;Data and number systems;Hardware overview;Software overview;Algorithms;Networks and the web;Computing in Ghana
+100|Office Productivity Tools|Documents, sheets and slides done well.|Word processing;Styles and templates;Spreadsheet basics;Formulas;Charts;Presentations;Cloud collaboration;Automation tips
+100|Computer Hardware Fundamentals and Circuits|Inside the machine, from circuits to boards.|Electricity basics;Components;Power supplies;Motherboards;Processors and memory;Storage;Assembly;Troubleshooting
+100|Programming Fundamentals with Python|Write your first real programs.|Setup and first program;Variables and types;Decisions;Loops;Functions;Lists and dictionaries;Files;Debugging
+100|Programming in C|Learn how programs meet memory.|Structure of a C program;Types and operators;Control flow;Functions;Arrays and strings;Pointers;Structures;File handling
+100|Algebra and Trigonometry for Computing|The algebra behind later courses.|Sets and numbers;Functions;Polynomials;Exponentials and logs;Sequences;Trigonometry;Complex numbers;Matrices intro
+100|Vectors and Geometry|Lines, planes and vectors.|Coordinates;Vectors;Dot product;Cross product;Lines and planes;Conics;Transformations;Uses in graphics
+100|Calculus I|Limits, derivatives and integrals.|Limits;Derivatives;Rules of differentiation;Curve sketching;Optimisation;Integration;Area;Fundamental theorem
+200|Calculus II|Go further with integration and series.|Integration techniques;Improper integrals;Sequences;Series;Taylor series;Differential equations;Several variables;Gradients
+100|Introduction to Statistics and Probability|Reason with chance and data.|Data and charts;Averages and spread;Probability rules;Conditional probability;Random variables;Binomial and Poisson;Normal distribution;Estimation
+100|Mathematics for IT Professionals|Practical maths for IT work.|Number systems;Logic;Sets and relations;Functions;Matrices;Counting;Graphs;Modular arithmetic
+200|Discrete Mathematics|The mathematics of computing.|Logic;Proof;Sets and relations;Functions;Counting;Recurrence;Graphs;Trees
+200|Linear Algebra for Computing|Matrices for graphics, data and AI.|Systems of equations;Matrix operations;Determinants;Vector spaces;Linear maps;Eigenvalues;Orthogonality;Singular values
+200|Object-Oriented Programming with Java|Design programs with objects.|Classes and objects;Encapsulation;Inheritance;Polymorphism;Interfaces;Exceptions;Collections;Small project
+200|Programming in C++|Performance and objects together.|Basics;References and pointers;Classes;Operator overloading;Inheritance;Templates;Standard library;Memory management
+200|Programming in C# and .NET|Build desktop and web apps on .NET.|C# basics;Classes;LINQ;Windows apps;ASP.NET basics;Entity Framework;Testing;Deployment
+200|Data Structures and Algorithms I|Choose the right structure.|Complexity;Arrays and lists;Stacks and queues;Linked lists;Trees;Hash tables;Searching;Sorting
+300|Data Structures and Algorithms II|Advanced structures and design methods.|Balanced trees;Heaps;Graphs;Shortest paths;Greedy methods;Divide and conquer;Dynamic programming;String algorithms
+400|Design and Analysis of Algorithms|Prove it works and know its cost.|Asymptotics;Recurrences;Amortised analysis;Network flow;NP-completeness;Approximation;Randomised algorithms;Case studies
+200|Digital Logic and Systems Design|From gates to working circuits.|Boolean algebra;Gates;Simplification;Combinational circuits;Flip-flops;Counters and registers;State machines;HDL basics
+200|Computer Architecture and Organisation|How a processor really runs code.|Von Neumann model;Instruction sets;Assembly basics;Data path;Pipelining;Cache;Memory hierarchy;Input and output
+200|Assembly Language Programming|Speak directly to the processor.|Registers;Addressing;Arithmetic;Branches;Procedures;Stack;Interrupts;Linking with C
+200|Web Design and Multimedia|Design sites people enjoy using.|HTML;CSS layout;Responsive design;Colour and type;Images and video;Accessibility;Prototyping;Publishing
+200|Front-End Web Development|Interactive pages with JavaScript.|JavaScript basics;DOM;Events;Fetch and APIs;Modules;State;Frameworks;Performance
+300|Back-End Web Development|Servers, APIs and data.|HTTP;Node.js basics;REST design;Authentication;Databases;Validation and errors;Testing;Deployment
+200|PHP and MySQL Web Development|Build data-driven sites the classic way.|PHP basics;Forms;Sessions;MySQL;Prepared statements;Login systems;MVC and Laravel intro;Hosting
+300|Full-Stack Web Project|Take one product from idea to launch.|Requirements;Design;Data model;API;Front end;Testing;Deployment;Presentation
+200|Mobile Application Development|Apps for the phones people carry.|Mobile platforms;Layouts;Navigation;State;Local storage;APIs;Notifications;Publishing
+300|Android Development with Kotlin|Native Android from scratch.|Kotlin basics;Activities;Jetpack Compose;Lists;Room database;Networking;Background work;Play Store
+300|Cross-Platform Apps with Flutter|One codebase, many devices.|Dart basics;Widgets;Layouts;State management;Navigation;APIs;Storage;Release
+200|Systems Administration|Keep servers healthy.|Role of an admin;Users and groups;File systems;Processes and services;Networking setup;Backup;Monitoring;Automation scripts
+200|Linux Essentials|Be at home in the terminal.|Shell basics;Files and permissions;Text tools;Packages;Processes;Shell scripts;SSH;Services
+200|Windows Server Administration|Run a Windows network.|Installing;Active Directory;Group Policy;DNS and DHCP;File services;Updates;Backup;Security
+200|Software Engineering|Build software as a team.|Process models;Requirements;Design;UML;Coding standards;Testing;Maintenance;Teamwork
+400|Advanced Software Engineering|Scale software and teams.|Architecture;Patterns;DevOps;Microservices;Refactoring;Metrics;Reliability;Case studies
+300|Agile Methods and Scrum|Deliver value in short cycles.|Agile values;Scrum roles;Backlogs;Sprints;User stories;Estimation;Kanban;Retrospectives
+300|Software Testing and Quality Assurance|Find faults before users do.|Why test;Test levels;Black box;White box;Automation;Bug reports;Performance testing;Test plans
+300|Software Architecture and Design Patterns|Structures that last.|Quality attributes;Layers;Event-driven;Creational patterns;Structural patterns;Behavioural patterns;Trade-offs;Documentation
+300|Software Evolution and Maintenance|Improve code that already exists.|Legacy code;Version control;Code smells;Refactoring;Regression tests;Migration;Documentation;Technical debt
+300|Operating Systems|How one machine runs many programs.|Roles of an OS;Processes;Threads;Scheduling;Synchronisation;Deadlock;Memory management;File systems
+400|Distributed Systems|Many machines acting as one.|Models;Communication;Time and order;Consistency;Replication;Consensus;Fault tolerance;Case studies
+300|Computer Networks|How data finds its way.|Layers and models;Ethernet;IP addressing;Subnetting;Routing;TCP and UDP;Application protocols;Troubleshooting
+400|Advanced Computer Networks|Modern routing, control and performance.|Interior routing;BGP;IPv6;Quality of service;Software-defined networks;Data centre networks;Multicast;Network measurement
+300|Routing and Switching|Configure real networks.|Switch basics;VLANs;Trunking;Spanning tree;Static routes;OSPF;Access lists;NAT
+400|Wireless Systems and Networks|Wi-Fi, cellular and beyond.|Radio basics;Wi-Fi standards;Cellular evolution;4G and 5G;Bluetooth and short range;Planning coverage;Security;Troubleshooting
+400|Telecommunication Systems|How voice and data cross a country.|Signals;Modulation;Multiplexing;Transmission media;Switching;Mobile networks;Fibre in Ghana;Regulation
+400|Network Performance Analysis and Modelling|Measure and predict networks.|Metrics;Traffic models;Queueing;Simulation;Measurement tools;Capacity planning;Optimisation;Reporting
+400|Network Servers and Infrastructure|Run the services networks rely on.|DNS;DHCP;Web servers;Mail;Directory services;Virtualisation;High availability;Monitoring
+300|Database Fundamentals|Store data so it can be trusted.|Why databases;Relational model;ER diagrams;Normalisation;SQL queries;Joins;Transactions;Security
+400|Advanced Databases|Beyond simple tables.|Query optimisation;Indexing;Concurrency;Recovery;Distributed databases;NoSQL;Object and document stores;Case studies
+300|Database Administration|Keep the data safe and fast.|DBA role;Installing;Users and roles;Backup and restore;Tuning;Monitoring;Replication;Upgrades
+200|SQL for Data Work|Ask good questions of data.|Select and filter;Sorting and grouping;Joins;Subqueries;Window functions;Views;Data changes;Practice cases
+300|NoSQL and Big Data Stores|Data at a different shape and scale.|Why NoSQL;Key-value stores;Document stores;Column stores;Graph databases;CAP trade-offs;Hadoop and Spark;Choosing
+400|Data Mining and Warehousing|Find patterns in stored data.|Warehouse design;ETL;OLAP;Association rules;Classification;Clustering;Evaluation;Ethics
+300|Business Intelligence and Dashboards|Turn data into decisions.|Questions and KPIs;Data modelling;Power BI basics;Charts that work;Interactivity;Data refresh;Storytelling;Governance
+300|Introduction to Artificial Intelligence|Machines that search, reason and learn.|What AI is;Agents;Search;Games;Knowledge and logic;Uncertainty;Learning overview;AI and society
+300|Machine Learning|Teach computers from examples.|Learning types;Data preparation;Linear models;Trees;Evaluation;Overfitting;Clustering;Deployment basics
+400|Deep Learning|Neural networks in practice.|Neurons and layers;Training;Regularisation;Convolutional networks;Sequence models;Transformers;Transfer learning;Responsible use
+400|Natural Language Processing|Computers and human language.|Text processing;Language models;Embeddings;Classification;Translation;Ghanaian languages;Large language models;Evaluation
+400|Computer Vision|Teach computers to see.|Images;Filters;Edges and features;Segmentation;Detection;Deep vision;Video;Applications in Ghana
+300|Image Processing|Improve and measure images.|Digital images;Histograms;Filtering;Frequency domain;Morphology;Compression;Segmentation;Medical images
+400|Digital Signal Processing|Signals in numbers.|Signals and systems;Sampling;Convolution;Fourier transform;Filters;Z-transform;Audio uses;Implementation
+400|Designing Intelligent Agents|Software that acts for itself.|Agent types;Reactive agents;Planning;Multi-agent systems;Communication;Learning agents;Language agents;Safety
+300|Data Science with Python|From raw data to insight.|Notebooks;NumPy;Pandas;Cleaning;Exploring;Visualising;Modelling;Reporting
+400|Statistical Models for Data Science|Models you can explain.|Regression;Logistic regression;Generalised models;Model choice;Time series;Bayesian ideas;Causal questions;Communication
+400|Information Visualisation|Show data honestly and clearly.|Perception;Chart choice;Colour;Maps;Interaction;Dashboards;Storytelling;Critique
+400|Computational Models for Social Media Mining|Learn from online networks.|Graph basics;Centrality;Communities;Influence;Text mining;Misinformation;Ethics;Project
+300|Embedded Systems and Internet of Things|Small computers, real-world jobs.|Microcontrollers;Sensors;Actuators;Arduino;Communication protocols;Cloud links;Power;Smart farm project
+300|Robotics Fundamentals|Sense, think, move.|Robot parts;Kinematics;Sensors;Motor control;Path planning;ROS basics;Safety;Build project
+300|Cloud Computing|Rent computing and use it well.|Cloud models;Virtual machines;Storage;Networking;Databases;Serverless;Security;Costs
+400|DevOps and Continuous Delivery|Ship often and safely.|Culture;Git workflows;Pipelines;Containers;Infrastructure as code;Monitoring;Incidents;Security in pipelines
+300|Docker and Kubernetes|Package and run anywhere.|Containers;Images;Compose;Registries;Pods and services;Deployments;Storage;Troubleshooting
+200|Git and GitHub for Teams|Never lose code again.|Commits;Branches;Merging;Remotes;Pull requests;Conflicts;Actions;Good habits
+300|Information Security Management|Protect information as an organisation.|Security goals;Risk;Policies;Standards;Access control;Awareness;Continuity;Audit
+400|Systems and Network Security|Defend machines and networks.|Threats;Hardening;Firewalls;Intrusion detection;VPNs;Malware defence;Incident response;Monitoring
+300|Cryptography|Secrets, signatures and trust.|Classical ciphers;Symmetric encryption;Hashing;Public key;Signatures;Certificates;TLS;Common mistakes
+400|Ethical Hacking and Penetration Testing|Test defences lawfully.|Law and permission;Methodology;Reconnaissance;Scanning concepts;Web weaknesses;Reporting;Fixing findings;Careers
+400|Digital Forensics|Find and preserve digital evidence.|Principles;Evidence handling;Disk imaging;File recovery;Mobile devices;Network evidence;Reports;Ghanaian law
+300|Secure Software Development|Build safety in from the start.|Threat modelling;Input validation;Authentication;OWASP risks;Secrets;Dependencies;Code review;Security testing
+300|Cybersecurity Law and Data Protection in Ghana|Know the rules you work under.|Cybersecurity Act;Data Protection Act;Data subjects;Breach duties;Electronic transactions;Evidence;Compliance;Case studies
+400|Compilers|Turn source code into programs.|Phases;Lexical analysis;Grammars;Parsing;Semantic analysis;Intermediate code;Optimisation;Code generation
+300|Theory of Computation|What can be computed at all?|Languages;Finite automata;Regular expressions;Context-free grammars;Pushdown automata;Turing machines;Decidability;Complexity
+300|Programming Language Concepts|Why languages differ.|Syntax and semantics;Types;Scope;Functions;Functional ideas;Logic programming;Concurrency;Choosing a language
+300|Functional Programming|Think in functions.|Pure functions;Immutability;Higher-order functions;Recursion;Types;Lazy evaluation;Functors and monads gently;In everyday languages
+200|Numerical and Computational Methods|Get good answers from approximate ones.|Errors;Root finding;Linear systems;Interpolation;Integration;Differential equations;Fitting;Coding methods
+400|Parallel and High-Performance Computing|Make many cores work together.|Why parallel;Shared memory;Message passing;GPU basics;Speed-up laws;Patterns;Profiling;Case study
+300|Computer Graphics|Draw worlds with maths.|Pipeline;Transformations;Rasterisation;Lighting;Texture;Curves;Ray tracing;WebGL
+300|Principles of 3D Environments|Model and light 3D scenes.|3D space;Modelling;Materials;Lighting;Animation;Cameras;Rendering;Export to engines
+300|Game Engine Architecture|What runs beneath a game.|Game loop;Rendering;Physics;Input;Audio;Scripting;Resources;Optimisation
+300|Game Development with Unity|Make a game you can share.|Interface;Objects and scenes;Scripting;Physics;Animation;User interface;Sound;Publishing
+400|Virtual and Augmented Reality|Build immersive experiences.|Concepts;Hardware;Interaction;Design for comfort;AR frameworks;VR project;Education and health;Testing
+300|Human-Computer Interaction|Design for real people.|Users and context;Research;Personas;Wireframes;Prototypes;Usability tests;Accessibility;Evaluation
+300|UI and UX Design|Make it clear, then beautiful.|Design process;Layout;Typography;Colour;Components;Figma basics;Mobile patterns;Portfolio
+400|Persuasive Systems Development|Technology that changes habits, ethically.|Behaviour models;Persuasive features;Ethics;Dark patterns;Health uses;Prototype;Measuring;Case studies
+200|E-Business Architectures|How online business works.|Models;Online shops;Payments and mobile money;Security;Logistics;Analytics;Customer care;Regulation
+200|Information Modelling and Specification|Describe systems precisely.|Requirements;Data models;Process models;Use cases;State models;Formal specification;Validation;Tools
+200|Systems Analysis and Design|Understand a problem, then design a system.|Life cycle;Feasibility;Gathering requirements;Process modelling;Data modelling;Design;Implementation;Review
+300|IT Project Management|Deliver on time, on budget.|Project life cycle;Scope;Schedules;Cost;Risk;Teams;Communication;Closing
+400|Management Principles in Computing|Lead people and technology.|Management basics;Strategy;Teams;Finance;Procurement;Change;Governance;Leadership
+400|Social, Legal, Ethical and Professional Issues in Computing|Do the right thing with technology.|Ethics;Privacy;Intellectual property;Professional codes;AI ethics;Digital divide;Whistleblowing;Case studies
+300|Research Methods in Computing|Ask and answer research questions.|Finding a problem;Literature;Methods;Experiments;Surveys;Analysis;Writing;Ethics
+400|Final Year Project in Computing|Plan, build, write, defend.|Choosing a topic;Proposal;Literature;Design;Build;Testing;Report;Defence
+300|Industrial Attachment in IT|Get the most from your internship.|Preparing;First week;Logbook;Working in teams;Learning on the job;Problem solving;Report;Turning it into work
+300|Geographic Information Systems|Put data on the map.|Spatial data;Coordinates;QGIS basics;Layers;Analysis;Remote sensing;Web maps;Ghana case
+400|Bioinformatics|Computing for biology.|Biology basics;Sequence data;Alignment;Databases;Phylogenetics;Gene expression;Protein structure;Pipelines
+400|Blockchain Fundamentals|Ledgers, trust and limits.|Hashes and blocks;Consensus;Bitcoin;Ethereum;Smart contracts;Uses in Ghana;Risks and regulation;When not to use it
+300|Financial Technology and Mobile Money Systems|The systems behind MoMo.|Payments basics;Mobile money in Ghana;Interoperability;APIs;Fraud;Regulation;Credit and savings;Building a service
+200|Technical Support and Help Desk|Solve problems and keep users calm.|Support levels;Customer care;Diagnosis method;Operating system faults;Network faults;Printers;Remote support;Documentation
+200|Computer Maintenance and Repair|Fix it, do not bin it.|Tools and safety;Diagnosis;Power faults;Memory and storage;Laptop repair;Phone basics;Data recovery;Preventive care
+200|Structured Cabling and Fibre Basics|Cable a building properly.|Standards;Tools;Copper cabling;Termination;Testing;Fibre basics;Safety;Documentation
+300|Open Source Development|Contribute to software the world uses.|Licences;Finding projects;First contribution;Issues;Reviews;Community;Maintaining;Funding
+300|API Design and Integration|Make systems talk.|REST;JSON;Versioning;Authentication;Webhooks;Rate limits;Documentation;GraphQL
+200|Digital Literacy and Online Safety|Use technology safely and well.|Devices;Search;Passwords;Scams;Social media;Misinformation;Privacy;Digital footprint
+200|Technical Writing for IT|Write what users will read.|Audience;Structure;Plain language;Screenshots;User guides;API docs;Editing;Portfolio
+300|Enterprise Systems and ERP|Software that runs organisations.|ERP basics;Modules;Processes;Implementation;Data migration;Odoo tour;Change management;Case study
+300|Digital Marketing for Tech Startups|Reach users without wasting money.|Positioning;Content;Search;Social media;Email;Analytics;Paid ads;Growth tests
+300|Tech Entrepreneurship and Startups|From idea to first customers.|Problem finding;Customer interviews;MVP;Business model;Registration in Ghana;Funding;Pitching;Scaling
+200|Prompting and Working with AI Tools|Use AI well and check its work.|How language models work;Clear prompts;Checking answers;Coding with AI;Study with AI;Privacy;Academic honesty;Limits
+400|Building Applications with Large Language Models|Products powered by AI.|Model APIs;Prompts in code;Structured output;Retrieval;Agents;Evaluation;Safety;Cost
+300|Simulation and Modelling|Try it in software first.|Why simulate;Random numbers;Queue models;Discrete events;Validation;Output analysis;Tools;Project
+300|Operations Research for Computing|Best use of limited resources.|Linear programming;Simplex idea;Transport problems;Assignment;Networks;Queues;Decision analysis;Solver tools

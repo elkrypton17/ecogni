@@ -1,0 +1,85 @@
+#more
+200 C|Operating Systems for Users: Windows, macOS and Linux|Know your way around every desktop.|Interfaces;Files;Users;Settings;Updates;Security;Command line;Troubleshooting
+200 C|JavaScript Deep Dive|Understand the language of the web.|Scope and closures;Objects;Prototypes and classes;Promises;Async and await;Modules;Errors;Testing
+200 C|TypeScript for Web Developers|Safer JavaScript for bigger projects.|Why types;Basic types;Interfaces;Functions;Generics;Narrowing;Config;Migrating a project
+300 C|React and Modern User Interfaces|Component-based front ends.|Components;Props;State;Effects;Forms;Routing;Data fetching;Performance
+300 C|Django Web Framework|Python on the server.|Project setup;Models;Views;Templates;Forms;Authentication;REST;Deployment
+300 C|Laravel for Professionals|Productive PHP applications.|Routing;Controllers;Eloquent;Blade;Validation;Authentication;Queues;Testing
+300 C|iOS Development with Swift|Apps for iPhone.|Swift basics;SwiftUI;State;Lists;Networking;Storage;Testing;App Store
+300 C|Rust Programming|Fast and memory-safe code.|Setup;Ownership;Borrowing;Structs and enums;Errors;Traits;Concurrency;Command-line project
+300 C|Go Programming|Simple, fast services.|Basics;Types;Functions;Interfaces;Goroutines;Channels;HTTP services;Testing
+200 C|Data Analysis with Excel|Answers from spreadsheets.|Clean data;Formulas;Lookups;Pivot tables;Charts;What-if;Power Query;Reporting
+200 C|R Programming for Statistics|Statistics in code.|R basics;Data frames;Tidy data;Plots;Tests;Regression;Reports;Packages
+400 C|Big Data Engineering|Pipelines that move data reliably.|Architecture;Batch;Streaming;Storage formats;Spark;Orchestration;Quality;Cost
+400 C|Reinforcement Learning|Learning by trial and reward.|Agents and rewards;Markov decisions;Value functions;Q-learning;Policy methods;Deep methods;Simulation;Limits
+400 C|Machine Learning Operations|Keep models working after launch.|Life cycle;Versioning;Pipelines;Serving;Monitoring;Drift;Testing;Governance
+300 C|AI Ethics and Governance|Build AI people can trust.|Fairness;Transparency;Privacy;Accountability;Safety;Regulation;African perspectives;Case studies
+300 C|Cyber Threat Awareness for Organisations|Teach a workplace to stay safe.|Threat landscape;Phishing;Passwords;Mobile safety;Social engineering;Reporting;Campaigns;Measuring
+400 C|Security Operations and Incident Response|Detect, contain, recover.|SOC roles;Logs;SIEM;Alert triage;Containment;Recovery;Reporting;Lessons learned
+400 C|Cloud Security|Protect what you do not own.|Shared responsibility;Identity;Network controls;Data protection;Containers;Logging;Compliance;Incident cases
+300 C|Network Security Fundamentals|Defend the paths data takes.|Threat models;Segmentation;Firewalls;VPN;Wireless security;Monitoring;Policies;Lab design
+300 C|Virtualisation Technologies|Many machines in one.|Concepts;Hypervisors;Virtual networks;Storage;Snapshots;Migration;Backup;Desktop virtualisation
+300 C|Email, Hosting and Domain Management|Run an organisation's online presence.|Domains;DNS records;Hosting types;cPanel;Email setup;SPF, DKIM and DMARC;Backups;Security
+200 C|WordPress Website Development|Launch sites clients can manage.|Setup;Themes;Pages;Plugins;WooCommerce;Speed;Security;Handover
+200 C|Graphic Design for Digital Media|Visuals that communicate.|Principles;Colour;Typography;Images;Logos;Social media posts;Print basics;Portfolio
+200 C|Video Production and Editing|Tell stories on screen.|Planning;Camera basics;Sound;Lighting;Editing;Colour;Titles;Export and publish
+300 C|Computer Animation|Bring drawings and models to life.|Principles;Storyboards;2D animation;Rigging;Keyframes;3D motion;Rendering;Short film
+300 C|E-Learning Systems and Educational Technology|Technology that helps people learn.|Learning theory;LMS;Content design;Assessment;Video;Low bandwidth design;Analytics;Accessibility
+300 C|E-Government and Digital Public Services|Better services for citizens.|Concepts;Ghana's digital services;Identity;Interoperability;Inclusion;Security;Procurement;Case studies
+300 C|IT Service Management|Keep services reliable.|Service life cycle;ITIL ideas;Incidents;Problems;Changes;Service levels;Knowledge base;Improvement
+400 C|IT Audit and Controls|Check that systems do what they should.|Audit process;Risk;General controls;Application controls;Evidence;Data analytics;Reporting;Follow-up
+300 C|Data Protection and Privacy Engineering|Privacy by design.|Principles;Data mapping;Minimisation;Consent;Anonymisation;Retention;Impact assessment;Breach response
+200 C|Computational Thinking and Problem Solving|Break problems into steps.|Decomposition;Patterns;Abstraction;Algorithms;Flowcharts;Pseudocode;Puzzles;From idea to code
+400 C|Quantum Computing Basics|A gentle first look.|Qubits;Superposition;Gates;Entanglement;Circuits;Algorithms;Hardware;What it means for security
+300 C|Agricultural Technology Systems|Computing for farms.|Farm data;Sensors;Drones;Weather data;Market platforms;Advisory apps;Offline design;Case studies
+300 C|Health Information Systems Development|Software for clinics and hospitals.|Clinical workflow;Records;Standards;HL7 and FHIR;Privacy;Usability;Testing;Implementation
+300 C|Competitive Programming|Solve hard problems fast.|Strategy;Complexity;Greedy;Dynamic programming;Graphs;Number theory;Strings;Contest practice
+200 C|Interview Preparation for Tech Jobs|Show what you can do.|CV and portfolio;GitHub profile;Data structure questions;System design basics;Behavioural questions;Take-home tasks;Negotiation;Remote work
+300 L|Clinical Bacteriology of the Tropics|Bacteria behind local disease.|Typhoid;Cholera;Shigella;Anthrax;Brucella;Buruli ulcer;Yaws;Melioidosis
+300 L|Leucocyte Disorders and Reactive Changes|What white cells tell you.|Normal counts;Neutrophil changes;Lymphocyte changes;Eosinophils;Infection patterns;Leukaemoid reaction;Neutropenia;Film reporting
+300 L|Bone Marrow Examination|From aspirate to report.|Indications;Aspirate smears;Trephine;Staining;Cellularity;Differential;Iron stores;Reporting
+400 L|Advanced Quality Control Statistics|Numbers that catch errors.|Mean and SD;Levey-Jennings charts;Westgard rules;Bias;Imprecision;Total error;Method comparison;Uncertainty
+400 L|Method Validation and Verification|Prove that a method works.|Planning;Accuracy;Precision;Linearity;Detection limits;Interference;Reference ranges;Report
+400 L|Laboratory Accreditation and Auditing|Ready for inspection.|Standards;Gap analysis;Documents;Internal audit;Non-conformities;Corrective action;Assessment day;Keeping it up
+300 L|Biobanking and Specimen Archiving|Samples for the future.|Purpose;Consent;Collection;Processing;Storage;Tracking;Sharing;Governance
+300 L|Tissue Culture Techniques|Grow cells outside the body.|Aseptic work;Media;Primary culture;Cell lines;Counting;Freezing;Contamination;Uses
+300 L|Protein Techniques and Electrophoresis|Separate and measure proteins.|Protein structure;Extraction;Assays;SDS-PAGE;Western blot;Serum electrophoresis;Chromatography;Interpretation
+300 L|Clinical Endocrinology Laboratory|Hormones measured well.|Immunoassay;Thyroid;Pituitary;Adrenal;Reproductive;Diabetes markers;Dynamic tests;Interference
+300 L|Paediatric and Neonatal Laboratory Testing|Small samples, special ranges.|Micro-sampling;Reference ranges;Bilirubin;Newborn screening;Sepsis tests;Haematology;Glucose;Communication
+400 L|Genomics and Bioinformatics for Laboratory Scientists|Read genomes, responsibly.|Sequencing;File types;Quality;Alignment;Variants;Pathogen tracking;Databases;Reporting
+400 L|Emergency and Critical Laboratory Testing|Fast, right and phoned through.|Turnaround;Blood gases;Lactate;Coagulation;Cross-match;Critical values;Night duty;Disaster support
+300 L|Laboratory Teaching and Supervision|Train the next bench.|Adult learning;Bench teaching;Demonstrations;Competency checks;Feedback;Supervising students;Training plans;Records
+200 L|Preparation of Culture Media|Feed the microbes you want.|Media types;Weighing;pH;Sterilising;Pouring;Blood agar;Storage;Quality control
+300 L|Sexually Transmitted Infection Diagnosis|Accurate, confidential testing.|Specimens;Gonorrhoea;Chlamydia;Syphilis serology;Trichomonas;Herpes;Molecular tests;Confidentiality
+300 P|Clinical Nutrition for Physician Assistants|Food as treatment.|Assessment;Malnutrition;Obesity;Diabetes;Kidney disease;Liver disease;Tube feeding;Counselling
+300 P|Pain Medicine|Treat pain with skill and care.|Mechanisms;Assessment;Acute pain;Neuropathic pain;Cancer pain;Chronic pain;Opioid safety;Non-drug care
+300 P|Infectious Disease Emergencies|Hours count.|Sepsis;Meningitis;Severe malaria;Cholera;Tetanus;Viral haemorrhagic fever;Necrotising infection;Isolation
+300 P|Adolescent Medicine|The patient between child and adult.|Consultation;Growth;Acne;Sexual health;Mental health;Substance use;Chronic illness;Safeguarding
+300 P|Hypertension Management|Control the silent disease.|Measuring;Diagnosis;Work-up;Lifestyle;Medicines;Resistant cases;Emergencies;Follow-up systems
+300 P|Allergy and Clinical Immunology|From rash to anaphylaxis.|Mechanisms;Urticaria;Drug allergy;Food allergy;Asthma and rhinitis;Anaphylaxis;Immunodeficiency;Testing
+400 P|Forensic Medicine for Clinicians|Medicine that meets the law.|Medico-legal duty;Injury description;Assault cases;Sexual assault evidence;Child abuse;Death certification;Court;Ethics
+300 P|Substance Use and Addiction Medicine|Treat without judgement.|Science of addiction;Alcohol;Opioids and tramadol;Cannabis;Screening;Withdrawal;Treatment;Relapse prevention
+300 P|Sleep Medicine Basics|Why patients cannot sleep.|Normal sleep;Insomnia;Sleep apnoea;Restless legs;Parasomnias;Shift work;Medicines;Behavioural treatment
+300 P|Clinical Communication for Physician Assistants|Consultations that work.|Structure;Shared decisions;Bad news;Conflict;Telephone advice;Interpreters;Written advice;Complaints
+400 P|Telemedicine and Digital Practice|Care at a distance.|Models;Suitable cases;Virtual examination;Privacy;Prescribing;Tools;Rural Ghana;Evaluation
+300 P|Rural and Community Medicine|Good medicine far from the city.|Needs;Resources;Outreach;Transport;Emergencies;Community leaders;Seasonal disease;Staying supported
+300 N|Dialysis Access and Machine Basics|Know the machine, protect the access.|Principles;Machine parts;Water treatment;Fistula care;Catheter care;Starting;Complications;Ending safely
+300 N|Stoma and Continence Care|Confidence restored.|Types of stoma;Siting;Appliances;Skin care;Diet;Catheters;Pelvic floor;Psychology
+300 N|Stroke Nursing|From first hour to home.|Recognition;Acute care;Swallowing;Positioning;Communication;Mood;Preventing complications;Discharge
+300 N|Burns Nursing|Critical first care and long healing.|Assessment;Airway;Fluids;Pain;Dressings;Infection;Nutrition;Scars and rehab
+300 N|Infusion Pumps and Bedside Equipment|Use machines with confidence.|Pumps;Monitors;Oxygen concentrators;Suction;Nebulisers;Defibrillators;Alarms;Cleaning
+300 N|Nursing Informatics|Technology at the bedside.|Records;Data for care;Decision support;Mobile health;Safety;Privacy;Training;Change
+300 N|Child Protection and Abuse|See it, record it, act.|Types;Signs;Talking with children;Recording;Law;Referral;Working with families;Self-care
+200 N|Patient Education Skills|Teach so that patients can act.|Readiness;Health literacy;Teach-back;Materials;Groups;Children;Families;Evaluation
+400 N|Nurse Entrepreneurship and Private Practice|Start a service people need.|Ideas;Regulation;Home care;Costing;Quality;Marketing;Records;Growth
+300 N|Hospital-Acquired Infection Prevention|Stop infections before they start.|Burden;Catheter infections;Line infections;Pneumonia;Surgical site infection;Audits;Bundles;Reporting
+300 M|Preterm Labour and Birth|Buy time, prepare well.|Causes;Prediction;Steroids;Delaying labour;Birth;Newborn care;Family support;Prevention
+300 M|Multiple Pregnancy|Two or more, one plan.|Types;Diagnosis;Antenatal care;Complications;Labour;Birth;Postnatal care;Breastfeeding twins
+300 M|Post-Abortion Care|Lifesaving, respectful care.|Law and rights;Assessment;Bleeding;Infection;Uterine evacuation principles;Counselling;Contraception;Follow-up
+300 M|Antenatal Screening and Diagnosis|What tests offer and what they cannot.|Purpose;Blood tests;Infection screening;Sickle cell;Anomaly scan;Diabetes screening;Counselling;Results
+300 M|Birth Preparedness and Complication Readiness|Plan before pain begins.|Birth plan;Danger signs;Transport;Money and insurance;Blood donors;Companion;Community role;Checking plans
+300 M|Prevention of Mother-to-Child Transmission|A generation without HIV.|Testing;Antiretrovirals;Labour;Newborn prophylaxis;Infant feeding;Early infant diagnosis;Syphilis and hepatitis B;Adherence
+300 M|Menopause and Midlife Health|Care for the years after.|Changes;Hot flushes;Bleeding;Bones;Heart;Sexual health;Treatment choices;Counselling
+300 M|Newborn Feeding Problems|When feeding is not easy.|Assessment;Tongue-tie;Low supply;Preterm feeding;Cup feeding;Growth faltering;Tube feeding;Support
+400 M|Midwife-Led Care Models|Midwives leading, women choosing.|Evidence;Continuity;Birth centres;Risk selection;Referral;Staffing;Costs;Starting in Ghana
+200 M|Exercise and Physical Wellbeing in Pregnancy|Move safely, feel better.|Benefits;Body changes;Posture;Pelvic floor;Safe exercise;Warning signs;Back pain;After birth

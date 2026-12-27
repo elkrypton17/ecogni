@@ -1,0 +1,60 @@
+#P
+100|Introduction to the Physician Assistant Profession|The role, its history and its limits.|History;PA in Ghana;Scope;Regulation;Teamwork;Ethics;Types of PA;Career paths
+100|History of Medicine|How we learned to heal.|Ancient healing;African medicine;Germ theory;Anaesthesia;Antibiotics;Medicine in Ghana;Ethics scandals;Medicine today
+200|Clinical Methods I: History Taking|Most diagnoses begin here.|Approach;Presenting complaint;Pain history;Past history;Medicines and allergies;Family and social history;Systems review;Presenting a case
+200|Clinical Methods II: Physical Examination|Look, feel, tap, listen.|General examination;Cardiovascular;Respiratory;Abdomen;Nervous system;Musculoskeletal;Ear, nose and throat;Recording
+200|Clinical Reasoning and Differential Diagnosis|From symptoms to a sound list.|How clinicians think;Problem lists;Building differentials;Probability;Red flags;Test choice;Bias;Practice cases
+200|Clinical Procedures|Hands-on skills for daily practice.|Consent and asepsis;Venepuncture;Cannulation;Injections;Catheters;Nasogastric tubes;Suturing;Incision and drainage
+300|Internal Medicine I: Heart and Lungs|Adult heart and lung disease.|Hypertension;Heart failure;Ischaemic heart disease;Arrhythmias;Asthma and COPD;Pneumonia;Tuberculosis;Pleural disease
+300|Internal Medicine II: Gut, Liver and Kidneys|Digestive and renal disease.|Dyspepsia;Diarrhoea;Hepatitis;Cirrhosis;GI bleeding;Acute kidney injury;Chronic kidney disease;Nephrotic syndrome
+300|Internal Medicine III: Hormones, Blood and Joints|Endocrine, blood and rheumatic disease.|Diabetes;Diabetic emergencies;Thyroid;Anaemia;Sickle cell disease;Bleeding disorders;Arthritis;Lupus
+300|Internal Medicine IV: Nerves and Infection|Neurology and infectious disease.|Headache;Stroke;Epilepsy;Meningitis;Neuropathy;Fever approach;HIV;Sepsis
+300|General Surgery I: Principles|Think and act surgically.|Surgical patient;Fluids;Shock;Wounds;Infection;Lumps;Hernias;Perioperative care
+300|General Surgery II: Abdomen and Beyond|Common surgical disease.|Acute abdomen;Appendicitis;Obstruction;Gall stones;Breast lumps;Thyroid lumps;Anorectal disease;Urological problems
+300|Obstetrics for Physician Assistants|Safe maternity decisions.|Antenatal care;Early bleeding;Late bleeding;Hypertension;Labour;Emergencies;Puerperium;Referral
+300|Gynaecology for Physician Assistants|Women's health in the consulting room.|History;Menstrual disorders;Pelvic pain;Discharge and STIs;Fibroids;Infertility;Contraception;Cancer screening
+300|Paediatrics I: Common Childhood Illness|The children you will see daily.|Approach;Fever;Cough;Diarrhoea;Malaria;Malnutrition;Rashes;Immunisation
+300|Paediatrics II: Newborns and Chronic Disease|Small babies and long illness.|Newborn examination;Neonatal sepsis;Jaundice;Seizures;Sickle cell disease;Heart disease;Development;Safeguarding
+300|Psychiatry|Mental illness in general practice.|Mental state;Depression;Anxiety;Psychosis;Bipolar disorder;Substance use;Suicide risk;Law and referral
+300|Managing ADHD, Autism, Learning Disabilities and Concussion|Recognise and support learning differences.|Neurodiversity;ADHD;Managing ADHD;Autism;Supporting autism;Learning disabilities;Concussion;Return to learning
+300|Disorders Related to Trauma, Anxiety and Stress|What fear does and what helps.|Stress;Anxiety;Anxiety disorders;How fear is learned;PTSD;Related conditions;Treatment;First response
+300|Cognitive Psychology and Neuropsychology|Mind, brain and what goes wrong.|Studying the mind;Brain tour;Perception;Attention;Memory;Language;Thinking;Practice
+300|Emergency Medicine|Sort, stabilise, decide.|Triage;Airway;Shock;Chest pain;Breathlessness;Altered consciousness;Poisoning;Trauma
+300|Orthopaedics and Trauma|Bones, joints and injuries.|Fracture basics;Upper limb;Lower limb;Open fractures;Dislocations;Back pain;Bone infection;Splints and casts
+300|Ophthalmology|Protect sight in primary care.|Eye examination;Red eye;Sudden loss of vision;Cataract;Glaucoma;Trauma;Children's eyes;Referral
+300|Ear, Nose and Throat Medicine|Common ENT, handled well.|Examination;Ear pain;Discharging ear;Hearing loss;Nose bleed;Sinusitis;Sore throat;Airway emergencies
+300|Dermatology|Read the skin, all skin.|Describing lesions;Eczema;Fungal;Bacterial;Scabies;Drug reactions;Tropical skin disease;Skin cancer
+300|Oral Health and Dental Emergencies|What to do before the dentist.|Mouth anatomy;Examination;Toothache;Abscess;Trauma;Gum disease;Oral cancer;Prevention
+300|Diagnostic Imaging|Choose and read basic images.|Modalities;Radiation safety;Chest X-ray;Abdominal X-ray;Bones;Ultrasound;CT basics;Requesting well
+300|ECG Interpretation|Twelve leads, one method.|Basics;Rate and rhythm;Axis;Chamber enlargement;Ischaemia;Blocks;Tachycardias;Practice strips
+300|Laboratory Medicine for Clinicians|Order wisely, read correctly.|Full blood count;Electrolytes;Liver tests;Urinalysis;Glucose tests;Malaria tests;Cultures;Pitfalls
+300|Clinical Pharmacology and Prescribing|Prescribe safely in Ghana.|Good prescribing;Standard Treatment Guidelines;Antibiotic choice;Pain;Children;Elderly;Kidney and liver disease;Errors
+300|Family Medicine and Primary Care|The whole person, over time.|Consultation models;Undifferentiated illness;Chronic care;Prevention;Families;Home visits;Referral;Records
+300|Tropical Medicine|Diseases of our climate.|Malaria;Typhoid;Schistosomiasis;Viral fevers;Rabies;Tetanus;Snakebite;Buruli ulcer
+300|Point-of-Care Ultrasound Basics|Answer simple questions at the bedside.|Machine;Safety;Free fluid;Heart glance;Lung;Pregnancy;Bladder;Limits
+400|Internal Medicine Clerkship|Get more from the medical ward.|Expectations;Clerking;Rounds;Common cases;Procedures;Presentations;On call;Portfolio
+400|General Surgery Clerkship|Ready for theatre and ward.|Expectations;Clerking;Theatre etiquette;Common cases;Post-op problems;Procedures;On call;Portfolio
+400|Paediatrics Clerkship|Confident with children.|Expectations;Clerking a child;Drug charts;Common cases;Procedures;Talking with parents;On call;Portfolio
+400|Obstetrics and Gynaecology Clerkship|Antenatal to theatre.|Expectations;Clerking;Labour ward;Emergencies;Gynae clinic;Procedures;On call;Portfolio
+400|Emergency Medicine Clerkship|Fast, calm and careful.|Expectations;Triage;Resuscitation;Common cases;Procedures;Handover;Difficult situations;Portfolio
+400|Public Health Clerkship|The district as your patient.|District system;Data;Surveillance;Outreach;CHPS;Programme review;Report;Presentation
+400|Anaesthesia for Physician Assistants|Principles of safe anaesthesia.|Assessment;Machine checks;Airway;Induction overview;Regional techniques;Monitoring;Emergencies;Recovery
+400|Critical Care Medicine Basics|The sickest patients, first principles.|Recognition;Oxygen and ventilation;Circulation;Sepsis;Coma;Fluids;Monitoring;Ethics
+400|Toxicology and Poisoning|Common poisons and first steps.|Approach;Toxidromes;Organophosphates;Paracetamol;Paraffin;Alcohols;Medicines;Prevention
+300|Urology and Men's Health|Common problems, open talk.|Urinary symptoms;Prostate;Stones;Scrotal pain;Haematuria;Erectile problems;Infertility;Catheters
+300|Cardiology in Primary Care|Hearts in the district hospital.|Risk;Murmurs;Heart failure;Atrial fibrillation;Rheumatic disease;Cardiomyopathy;Follow-up;Referral
+300|Endocrinology and Diabetes Care|Hormones in everyday practice.|Diabetes diagnosis;Treatment;Complications;Emergencies;Thyroid;Adrenal;Obesity;Children
+300|Nephrology Basics|Kidneys before it is too late.|Kidney tests;Acute injury;Chronic disease;Hypertension;Nephrotic syndrome;Infection;Dialysis;Prevention
+300|Neurology in Primary Care|Localise, then act.|Examination;Headache;Seizures;Weakness;Stroke;Neuropathy;Dementia;Referral
+300|Rheumatology and Joint Pain|Aches that need answers.|Approach;Osteoarthritis;Rheumatoid;Gout;Septic arthritis;Lupus;Back pain;Injections
+300|Haematology for Clinicians|Blood in the clinic.|Anaemia approach;Iron;Sickle cell;Malaria and blood;Bleeding;Clots;Leukaemia signs;Transfusion
+300|Oncology for Primary Care|Find it early, support always.|Warning signs;Breast;Cervix;Prostate;Liver;Childhood cancer;Emergencies;Palliative links
+300|Geriatric Medicine|Medicine for older bodies.|Ageing;Assessment;Falls;Confusion;Medicines;Frailty;Continence;Care plans
+300|Sports Medicine and Musculoskeletal Injury|Back to play, safely.|Assessment;Sprains;Knee;Shoulder;Concussion;Heat illness;Rehabilitation;Prevention
+400|Minor Surgery Skills|Small operations, high standards.|Consent;Local anaesthesia;Suturing;Lumps;Abscess;Ingrown nail;Circumcision principles;Complications
+400|Physician Assistant Licensure Exam Preparation|Get ready for the council's exam.|Format;Study plan;Medicine review;Surgery review;Paediatrics review;Obstetrics review;Public health review;Mock questions
+400|Physician Assistant OSCE Preparation|Show what you can do.|How OSCEs work;History stations;Examination stations;Data stations;Procedures;Counselling;Emergencies;Mock circuit
+400|Case Presentation and Medical Writing|Say it clearly, write it well.|Structure;Summary statement;Ward rounds;Referral letters;Discharge summaries;Case reports;Audit;Slides
+400|District Hospital Practice|Real work with few resources.|Outpatients;Night duty;Referral;Improvising safely;Working with nurses;Insurance and claims;Leadership;Staying well
+200|Biomedical Basis of Disease|Link science to patients.|Cell injury;Inflammation;Infection;Clotting;Cancer;Immunity;Shock;Multi-organ failure
+300|Clinical Epidemiology for Practice|Numbers that change decisions.|Test accuracy;Likelihood;Risk;Treatment effects;Screening;Guidelines;Audit;Outbreak role

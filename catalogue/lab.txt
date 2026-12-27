@@ -1,0 +1,57 @@
+#L
+100|Introduction to Medical Laboratory Science|What happens after the blood is drawn.|History and role;Laboratory sections;Specimen journey;Professional bodies;Ethics;Teamwork;Levels of laboratory;Careers
+100|Laboratory Safety and Biosafety|Go home healthy every day.|Hazards;Biosafety levels;Protective equipment;Spills;Chemical safety;Fire;Waste;Exposure response
+100|Laboratory Mathematics|Solutions, dilutions and counts.|Units;Molarity;Dilutions;Serial dilutions;Standard curves;Cell counts;Significant figures;Practice problems
+100|Cell Biology and Genetics for Laboratory Science|Cells and genes for the bench.|Cell structure;Membranes;Cell cycle;Chromosomes;DNA replication;Gene expression;Mutation;Inheritance
+100|Biophysics for Laboratory Science|Physics inside your instruments.|Light;Absorption;Electricity;Centrifugation;Osmosis;Radiation;Microscopy optics;Sound
+200|Phlebotomy and Specimen Collection|Good results start here.|Patient identity;Order of draw;Venepuncture;Capillary samples;Children;Other specimens;Transport;Rejection
+200|Microscopy|See clearly, record honestly.|Parts;Setting up;Oil immersion;Wet mounts;Stained smears;Phase and fluorescence;Care;Faults
+200|Laboratory Instrumentation and Maintenance|Know and care for your machines.|Balances;Centrifuges;Spectrophotometers;Analysers;Incubators;Autoclaves;Calibration;Maintenance logs
+200|Functional Histology|Normal tissue under the microscope.|Epithelium;Connective tissue;Muscle;Nerve;Blood vessels;Gut;Kidney and lung;Endocrine glands
+200|Haematology I: Blood Cells|Normal blood and how to study it.|Blood formation;Red cells;White cells;Platelets;Full blood count;Blood film;Haemoglobin measurement;ESR
+200|Haematology II: Anaemias|Why blood runs low.|Classification;Iron deficiency;B12 and folate;Haemolysis;G6PD deficiency;Aplastic anaemia;Reticulocytes;Case studies
+300|Haematology III: Haemoglobin Disorders|Sickle cell, thalassaemia and testing.|Haemoglobin structure;Sickle cell disease;Solubility tests;Electrophoresis;HPLC;Thalassaemia;Newborn screening;Counselling link
+300|Haematology IV: Haemostasis|Clotting, step by step.|Vessels and platelets;Coagulation;PT and APTT;Mixing studies;Haemophilia;Von Willebrand disease;DIC;Anticoagulant tests
+400|Haematology V: Blood Cancers|Leukaemia, lymphoma and myeloma.|Classification;Acute leukaemia;Chronic leukaemia;Lymphoma;Myeloma;Bone marrow;Cytochemistry;Flow cytometry
+300|Blood Transfusion Science I|Groups, matching and safety.|ABO;Rh;Antibody screening;Cross-matching;Donor selection;Collection;Storage;Transfusion reactions
+400|Blood Transfusion Science II|Run a safe blood service.|Components;Infection screening;Haemolytic disease of the newborn;Rare antibodies;Haemovigilance;Stock control;Donor motivation;Quality
+200|Bacteriology I|Grow and name bacteria.|Classification;Culture media;Gram stain;Biochemical tests;Staphylococci;Streptococci;Enterobacteria;Quality checks
+400|Bacteriology II|Difficult organisms and resistance.|Mycobacteria;Anaerobes;Neisseria;Spirochaetes;Susceptibility testing;ESBL and MRSA;Blood culture;Reporting
+300|Mycology|Fungi in the laboratory.|Fungal biology;Yeasts;Dermatophytes;Moulds;Direct microscopy;Culture;Cryptococcus;Opportunists
+300|Virology|Viruses and how we detect them.|Structure;Replication;Hepatitis viruses;HIV testing;Influenza and coronaviruses;Haemorrhagic fevers;Rapid tests;Molecular methods
+200|Laboratory Parasitology I: Blood and Tissue|Malaria and friends, correctly identified.|Thick and thin films;Plasmodium species;Parasite counts;Trypanosomes;Leishmania;Filaria;Toxoplasma;Quality control
+400|Laboratory Parasitology II: Intestinal and Others|Stool, urine and beyond.|Stool methods;Amoebae;Giardia;Roundworms;Tapeworms;Schistosoma;Cryptosporidium;Reporting
+200|Clinical Chemistry I: Foundations|Measure chemistry you can trust.|Specimens;Photometry;Glucose;Proteins;Enzymes;Reference ranges;Units;Quality control
+300|Clinical Chemistry II: Organ Function|Kidney, liver, heart and more.|Kidney tests;Liver tests;Cardiac markers;Lipids;Pancreas;Bone minerals;Electrolytes;Blood gases
+400|Clinical Chemistry III: Hormones and Special Tests|Endocrine and specialised chemistry.|Thyroid;Reproductive hormones;Adrenal;Tumour markers;Therapeutic drug levels;Toxicology;Inborn errors;Case studies
+300|Urinalysis and Body Fluids|Read what the body lets go.|Urine collection;Dipsticks;Microscopy;CSF;Pleural and ascitic fluid;Synovial fluid;Semen;Stool occult blood
+300|Histopathology I: Tissue Processing|From specimen to slide.|Reception;Fixation;Grossing basics;Processing;Embedding;Sectioning;H and E staining;Faults
+400|Histopathology II: Special Techniques|More than one stain.|Special stains;Immunohistochemistry;Frozen sections;Microorganisms in tissue;Artefacts;Quality;Digital pathology;Museum methods
+300|Cytology|Cells tell the story.|Principles;Pap smear;Staining;Fluid cytology;Fine needle samples;Screening;Reporting systems;Quality
+300|Immunodiagnostic Techniques|Antibodies as tools.|Antigen-antibody reactions;Agglutination;Precipitation;ELISA;Lateral flow;Fluorescence;Chemiluminescence;Pitfalls
+300|Molecular Biology Techniques|Work with DNA and RNA.|Extraction;Quantifying;PCR;Gel electrophoresis;Real-time PCR;Sequencing;Cloning basics;Contamination control
+400|Molecular Diagnostics|Genes in the clinic.|TB GeneXpert;HIV viral load;HPV testing;Genetic disease;Cancer markers;Pathogen genomics;Quality;Reporting
+300|Point-of-Care Testing|Reliable tests near the patient.|Principles;Malaria RDTs;HIV rapid tests;Glucose meters;Haemoglobin meters;Training users;Quality checks;Records
+300|Quality Management in Laboratories|Right result, every time.|Quality system;ISO 15189;SOPs;Internal control;External assessment;Audits;Corrective action;SLIPTA
+300|Laboratory Information Systems|Data from request to report.|Workflow;Barcodes;LIS features;Results release;Security;Interfaces;Downtime;Statistics
+400|Laboratory Management|Lead a laboratory.|Planning;Staffing;Budget;Procurement;Stock control;Equipment;Customer care;Leadership
+300|Antimicrobial Resistance and Stewardship|The laboratory's role in saving antibiotics.|How resistance arises;Methods;Breakpoints;Antibiograms;Surveillance;Reporting;Stewardship team;One Health
+300|Public Health Laboratory Practice|Laboratories that protect populations.|Reference laboratories;Surveillance;Outbreaks;Specimen shipping;Water testing;Food testing;Biosecurity;Reporting
+300|Food and Water Microbiology|Safe to eat, safe to drink.|Indicator organisms;Water sampling;Membrane filtration;Food spoilage;Food poisoning;HACCP;Standards;Field methods
+300|Pharmacology and Toxicology for Laboratory Science|Drugs and poisons, measured.|Kinetics;Drug assays;Antibiotic levels;Drugs of abuse;Heavy metals;Pesticides;Methods;Legal samples
+400|Forensic Laboratory Science|Evidence that stands in court.|Chain of custody;Blood stains;DNA profiling;Toxicology;Body fluids;Documents;Testifying;Ethics
+300|Reproductive and Andrology Laboratory|Tests behind fertility care.|Hormones;Semen analysis;Sperm function;Pregnancy tests;Embryology lab overview;Infection screening;Quality;Ethics
+300|Medical Entomology|Insects that carry disease.|Classification;Mosquitoes;Tsetse flies;Blackflies;Ticks and mites;Fleas and lice;Collection;Control
+300|Animal Handling and Laboratory Models|Care, ethics and the 3Rs.|Ethics;3Rs;Housing;Handling;Common models;Anaesthesia principles;Records;Alternatives
+400|Laboratory Research Project|Bench to dissertation.|Topic;Review;Design;Ethics and biosafety;Methods;Results;Writing;Defence
+200|Laboratory Attachment I: Peripheral Laboratory|Prepare for your first attachment.|Orientation;Reception;Phlebotomy;Malaria films;Haemoglobin;Stool and urine;Logbook;Report
+300|Laboratory Attachment II: Hospital Sections|Rotate with purpose.|Haematology bench;Blood bank;Chemistry;Microbiology;Histology;Quality tasks;Logbook;Report
+400|Medical Laboratory Licensure Exam Preparation|Get ready for the council's exam.|Format;Study plan;Haematology review;Chemistry review;Microbiology review;Transfusion review;Histology review;Mock questions
+400|Interpreting Laboratory Results|Join the dots with clinicians.|Reference ranges;Anaemia patterns;Infection patterns;Liver patterns;Kidney patterns;Critical values;Interference;Case studies
+300|Automation in the Laboratory|Work with modern analysers.|Principles;Haematology analysers;Chemistry analysers;Immunoassay;Flags;Maintenance;Validation;Troubleshooting
+300|Tuberculosis Laboratory Diagnosis|Find every case.|Sputum quality;Smear microscopy;GeneXpert;Culture;Drug resistance;Biosafety;Records;Quality
+300|HIV Laboratory Diagnosis and Monitoring|Test, confirm, follow.|Testing algorithm;Rapid tests;ELISA;Early infant diagnosis;CD4;Viral load;Quality;Confidentiality
+300|Stains and Reagents Preparation|Make it, label it, trust it.|Purity;Buffers;Gram reagents;Giemsa and Field stains;H and E;Ziehl-Neelsen;Storage;Quality checks
+400|Cancer Biology and Laboratory Diagnosis|What makes a cell turn.|Hallmarks;Oncogenes;Tumour spread;Biopsy pathway;Markers;Genetic tests;Common cancers in Ghana;Research
+400|Immunohaematology Case Studies|Solve blood bank puzzles.|Group discrepancies;Weak D;Positive antibody screen;Autoantibodies;Transfusion reaction work-up;Newborn disease;Emergency release;Reports
+200|Medical Laboratory Practice in Ghana|How laboratories work here.|Health system levels;Regulators;Private laboratories;Insurance;Ethics;Common tests;Supply problems;Improvement

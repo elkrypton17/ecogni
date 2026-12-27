@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ecogni</title>
+<meta name="description" content="Courses for students in Ghana: Computer Science and IT, Nursing, Midwifery, Physician Assistantship and Medical Laboratory Technology.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#home">Ecogni</a><nav class="row" style="gap:26px" id="nav" aria-label="Main"></nav></div></header>
+<p id="net" role="status" hidden>You are offline. Downloaded courses still work.</p>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<footer><div class="wrap"><p>Ecogni is for learning. It does not replace your lecturers, your supervising clinician or current national guidelines. In an emergency in Ghana, call 112.</p><p><a href="#about">How our lessons are written and checked</a></p></div></footer>
+<nav class="tabs" id="tabs" aria-label="Main"></nav>
+<button id="fab" data-act="tutor" aria-label="Open the AI tutor"><span class="orbdot"></span></button>
+<div id="toast" role="status"></div>
+<aside id="tutor" role="dialog" aria-label="AI tutor" aria-hidden="true" data-s="idle">
+<div class="top"><canvas id="orbs" width="138" height="138" aria-hidden="true"></canvas><div><b>AI tutor</b><p class="small dim" id="ctx">Ask about any course</p></div>
+<label class="ib" id="vwrap" title="Speak answers" hidden><input type="checkbox" id="von" aria-label="Speak answers aloud"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.5zM15.500 9a4.200 4.200 0 010 6M18 6.500a8 8 0 010 11"/></svg></label>
+<button class="ib" data-act="clearchat" aria-label="New conversation" title="New conversation"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button class="ib" data-act="closetutor" aria-label="Close tutor" title="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div id="vbar"><select id="vname" aria-label="Voice"><option value="">Default voice</option></select><select id="vrate" aria-label="Speed"><option value="0.8">Slow</option><option value="1" selected>Normal speed</option><option value="1.25">Fast</option></select></div>
+<div id="stage"><canvas id="orb" width="520" height="520" aria-hidden="true"></canvas><p id="ostate" role="status"></p></div>
+<div id="log" aria-live="polite"></div>
+<form id="ask"><button type="button" id="mic" class="ib" hidden aria-label="Speak your question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button><label for="q" hidden>Your question</label><textarea id="q" rows="1" placeholder="Ask anything"></textarea><button class="ib" id="send" aria-label="Send"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.500 11.500L12 5l6.500 6.500"/></svg></button></form>
+</aside>
+<script src="supabase.js" defer></script><script src="voice.js" defer></script><script type="module" src="app.js"></script>
+</body>
+</html>

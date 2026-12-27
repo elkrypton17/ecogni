@@ -1,0 +1,71 @@
+#N
+100|Fundamentals of Nursing|The base for all nursing care.|What nursing is;Nursing process;Vital signs;Hygiene and comfort;Positioning and movement;Elimination;Rest and sleep;Records
+100|Basic Nursing Skills|Do the everyday things safely.|Hand hygiene;Bed making;Bathing;Feeding;Temperature, pulse, respiration;Blood pressure;Specimens;Last offices
+100|Professional Adjustment in Nursing|Become a nurse, not only a student.|History of nursing;Nursing in Ghana;Council and codes;Professional image;Relationships;Rights and duties;Associations;Lifelong learning
+100|Nursing Process and Care Planning|Think, plan and write like a nurse.|Assessment;Nursing diagnosis;Goals;Interventions;Evaluation;Care plans;Documentation;Practice cases
+100|Therapeutic Communication for Nurses|Words that heal.|Nurse-patient relationship;Listening;Empathy;Silence and touch;Anxious patients;Angry relatives;Children;Handover
+100|Psychology for Nurses|Understand patients and yourself.|Behaviour and health;Development;Perception and pain;Emotion;Coping with illness;Hospital experience;Behaviour change;Nurse wellbeing
+200|Advanced Nursing Procedures|More complex bedside skills.|Aseptic technique;Wound dressing;Catheterisation;Nasogastric tubes;Oxygen therapy;Suction;Intravenous care;Blood transfusion
+200|Health Assessment for Nurses|Examine from head to toe.|Interviewing;General survey;Skin;Chest and lungs;Heart;Abdomen;Nervous system;Recording findings
+200|Medical Nursing I: Heart and Lungs|Care for adults with heart and lung disease.|Hypertension;Heart failure;Ischaemic heart disease;Rheumatic heart disease;Asthma;COPD;Pneumonia;Tuberculosis
+200|Medical Nursing II: Gut, Liver and Hormones|Digestive and endocrine conditions.|Gastritis and ulcers;Diarrhoeal disease;Hepatitis;Cirrhosis;Diabetes;Thyroid disease;Adrenal disorders;Nutrition support
+300|Medical Nursing III: Kidneys, Blood and Skin|Renal, blood and skin conditions.|Urinary infection;Acute kidney injury;Chronic kidney disease;Dialysis care;Anaemia;Sickle cell disease;Leukaemia;Skin disease
+300|Medical Nursing IV: Nerves, Joints and Infection|Neurological, joint and infectious disease.|Stroke;Epilepsy;Meningitis;Parkinson's disease;Arthritis;Typhoid;HIV care;Tetanus
+200|Surgical Nursing I: Principles|Care before, during and after surgery.|Surgical risk;Preoperative care;Consent;Postoperative care;Pain;Fluids and shock;Wound complications;Discharge
+200|Surgical Nursing II: Abdomen|Care for abdominal surgery.|Acute abdomen;Appendicitis;Hernia;Intestinal obstruction;Perforation and peritonitis;Stomas;Gall bladder;Haemorrhoids
+300|Surgical Nursing III: Chest, Urinary and Vessels|Specialised surgical care.|Chest drains;Breast surgery;Thyroid surgery;Prostate;Kidney stones;Vascular disease;Amputation;Skin grafts
+300|Surgical Nursing IV: Bones and Brain|Orthopaedic and neurosurgical care.|Fractures;Traction;Plaster care;Osteomyelitis;Spinal injury;Head injury;Raised pressure;Rehabilitation
+300|Paediatric Nursing I: The Well and Sick Child|Care for children and families.|Growth and development;Child in hospital;Family-centred care;Fever;Diarrhoea and dehydration;Pneumonia;Malaria;Immunisation
+300|Paediatric Nursing II: Long-Term Conditions|Children who live with illness.|Sickle cell disease;Asthma;Epilepsy;Congenital heart disease;Diabetes;Cancer;Cerebral palsy;Supporting parents
+300|Integrated Management of Childhood Illness|A clear method for sick children under five.|Why IMNCI;Danger signs;Cough;Diarrhoea;Fever;Ear problems;Nutrition;Counsel the mother
+300|High-Risk Newborn Nursing|Care for the smallest patients.|Newborn assessment;Prematurity;Warmth;Feeding;Jaundice;Infection;Birth asphyxia;Kangaroo care
+300|Childhood Emergencies|Act fast for a critically ill child.|Triage;Airway and breathing;Shock;Seizures;Coma;Poisoning;Burns;Resuscitation
+300|Obstetric Nursing|Maternity care every nurse needs.|Anatomy and conception;Normal pregnancy;Antenatal care;Normal labour;Puerperium;Bleeding;Pre-eclampsia;Newborn care
+300|Gynaecological Nursing|Care for women's health problems.|Menstrual disorders;Fibroids;Miscarriage;Ectopic pregnancy;Infection;Cervical cancer;Prolapse and fistula;Gynaecological surgery
+200|Mental Health Nursing I: Foundations|Care with respect and skill.|History and law;Therapeutic relationship;Mental state examination;Anxiety disorders;Depression;Bipolar disorder;Schizophrenia;Stigma
+300|Mental Health Nursing II: Management|Treat, support and keep people safe.|Risk assessment;De-escalation;Psychotropic medicines;Talking therapies;Substance use;Child mental health;Older adults;Rehabilitation
+300|Community Mental Health Nursing|Mental health care close to home.|Community model;Case finding;Home visits;Working with prayer camps;Relapse prevention;Family education;Rights;Records
+200|Public Health Nursing I|Nurse the community as your patient.|Community diagnosis;Home visiting;CHPS;Child welfare clinics;School health;Immunisation;Health education;Records
+300|Public Health Nursing II|Lead health programmes.|Programme planning;Disease surveillance;Outbreaks;Maternal and child health;Nutrition programmes;Occupational health;Supervision;Evaluation
+200|Child Welfare Clinic Management|Run a clinic mothers trust.|Clinic flow;Growth monitoring;Vaccine schedule;Cold chain;Injection safety;Counselling;Defaulter tracing;Reports
+200|Vaccines and Cold Chain|Keep vaccines strong from store to child.|How vaccines work;Ghana's schedule;Storage;Transport;Reconstitution;Adverse events;Wastage;Hesitancy
+300|Home-Based and Domiciliary Nursing|Bring safe care home.|Assessment at home;Bag technique;Wound care;Chronic illness;Elder care;Palliative care;Family teaching;Safety
+200|Theoretical Foundations of Nursing|Ideas that guide care.|Why theory;Nightingale;Henderson;Orem;Roy;Peplau;Watson;Using theory in Ghana
+300|Perioperative Nursing|Work safely in theatre.|Theatre design;Roles;Scrubbing and gowning;Instruments;Counts;Positioning;Anaesthesia support;Recovery room
+400|Critical Care Nursing|Care for the sickest adults.|ICU environment;Airway;Ventilators;Haemodynamics;Sedation;Sepsis;Fluids and drugs;Families in ICU
+300|Emergency and Trauma Nursing|The first hour matters.|Triage with SATS;Primary survey;Shock;Chest trauma;Head trauma;Burns;Road traffic injury;Resuscitation
+300|Anaesthetic Nursing Basics|Support safe anaesthesia.|Types of anaesthesia;Equipment checks;Airway aids;Drugs overview;Monitoring;Spinal care;Emergencies;Recovery
+300|Renal and Dialysis Nursing|Live well with kidney disease.|Kidney review;Causes in Ghana;Conservative care;Haemodialysis;Access care;Peritoneal dialysis;Complications;Transplant basics
+300|Oncology Nursing|Care through cancer.|Cancer biology;Screening;Chemotherapy safety;Radiotherapy care;Side effects;Pain;Body image;Survivorship
+300|Cardiac Nursing|Care for hearts under strain.|ECG basics;Heart failure care;Heart attack care;Hypertensive crisis;Rheumatic heart disease;Cardiac drugs;Rehabilitation;Education
+300|Diabetes Nursing and Education|Help people run their own diabetes.|Types;Monitoring;Diet;Insulin;Hypoglycaemia;Ketoacidosis;Foot care;Group education
+300|Ophthalmic Nursing|Protect sight.|Eye anatomy;Visual acuity;Red eye;Cataract;Glaucoma;Trachoma;Eye drops and dressings;Eye emergencies
+300|Ear, Nose and Throat Nursing|Care for hearing, breathing and voice.|Anatomy;Ear infection;Hearing loss;Nose bleeds;Sinus disease;Tonsils;Tracheostomy;Foreign bodies
+300|Orthopaedic Nursing|Get people moving again.|Assessment;Fracture care;Traction;Casts;Joint surgery;Bone infection;Clubfoot;Mobility aids
+300|Dermatology Nursing|Skin care for every skin tone.|Assessing dark skin;Eczema;Fungal infection;Scabies;Drug reactions;Leprosy and Buruli;Skin bleaching;Dressings
+300|Geriatric Nursing|Older people, better care.|Ageing;Assessment;Falls;Medicines;Dementia;Incontinence;Elder abuse;Family carers
+300|Rehabilitation Nursing|Regain function and independence.|Principles;Stroke rehab;Spinal injury;Mobility;Bladder and bowel;Aids;Psychological care;Returning home
+300|Sickle Cell Care for Nurses|A common condition, cared for well.|Genetics;Crisis;Pain control;Infection;Stroke;Pregnancy;Hydroxyurea;Living well
+200|Pain Assessment and Management for Nurses|Believe it, measure it, treat it.|Types of pain;Pain scales;Children;Non-drug methods;Analgesic ladder;Opioid safety;Chronic pain;Barriers
+200|Intravenous Therapy and Blood Transfusion|Lines, fluids and blood, safely.|Fluids;Cannulation;Rates;Site care;Complications;Blood groups;Transfusion checks;Reactions
+200|Nursing Documentation and Handover|If it is not written, it did not happen.|Principles;Charts;SOAP and SBAR;Incident reports;Electronic records;Legal points;Handover;Practice
+400|Nursing Leadership and Management|Lead a ward and a team.|Leadership styles;Delegation;Rotas;Conflict;Budgets;Supervision;Change;Quality
+400|Administration of Nursing Services|Manage nursing across an institution.|Structures;Policy;Staffing;Performance;Supplies;Risk;Accreditation;Planning
+400|Teaching Methods in Nursing|Teach students and patients well.|How adults learn;Lesson plans;Methods;Clinical teaching;Simulation;Assessment;Feedback;Teaching practice
+400|Curriculum Development in Nursing Education|Design programmes that work.|Models;Needs;Outcomes;Content;Methods;Assessment;Evaluation;Regulation
+300|Nursing Research and Statistics|Use and produce nursing evidence.|Questions;Reviews;Quantitative design;Qualitative design;Ethics;Analysis;Writing;Using findings
+400|Nursing Seminar and Current Issues|Debate what nursing faces today.|Migration;Staffing;Technology;Advanced practice;Policy;Ethics cases;Presentation;Debate
+400|Clinical Decision Making in Nursing|Notice, interpret, respond.|Clinical judgement;Cues;Priorities;Early warning scores;Escalation;Bias;Case simulations;Reflection
+200|Clinical Practicum I: Basic Nursing|Prepare for first ward placement.|Ward orientation;Vital signs;Hygiene;Feeding;Records;Procedures list;Logbook;Reflection
+300|Clinical Practicum II: Medical and Surgical|Get more from medical and surgical placements.|Objectives;Admission;Medicine rounds;Wound care;Pre and post op;Care study;Emergencies;Logbook
+300|Clinical Practicum III: Community and Mental Health|Placements outside the hospital.|Community entry;Home visits;Clinics;School visits;Psychiatric unit;Outreach;Report;Reflection
+400|Patient and Family Care Study|Write an outstanding care study.|Choosing a patient;Consent;Assessment;Analysis;Planning;Implementation;Evaluation;Write-up
+400|Nursing Licensure Exam Preparation|Get ready for the council's exam.|Exam format;Study plan;Medical nursing review;Surgical review;Maternal and child review;Mental health review;Pharmacology review;Mock questions
+400|Nursing OSCE Preparation|Practise until it is calm.|How OSCEs work;Vital signs;Injections;Wound dressing;Catheter;Resuscitation;Communication;Mock circuit
+300|School Health Nursing|Healthy pupils learn better.|Programme;Screening;Common illness;Menstrual health;Nutrition;Mental health;Emergencies;Teacher links
+300|Community Health Nursing Administration|Manage a CHPS zone or sub-district.|Mapping;Planning;Staff;Logistics;Data;Community leaders;Supervision;Budgets
+400|Advanced Practice in Nursing|Extend your scope safely.|Roles;Advanced assessment;Diagnostics;Prescribing issues;Consultation;Case management;Policy;Outcomes
+300|Fluid, Electrolyte and Acid-Base Nursing|Balance that saves lives.|Body fluids;Dehydration;Overload;Sodium;Potassium;Acid-base;Monitoring;Cases
+300|Neurological Nursing|Care for brain and nerves.|Assessment;Glasgow Coma Scale;Stroke care;Seizures;Meningitis;Spinal cord;Guillain-Barré;Rehabilitation
+300|Respiratory Nursing|Help patients breathe.|Assessment;Oxygen devices;Asthma attack;Pneumonia;TB care;Chest drains;Non-invasive support;Breathing exercises
+300|Travel, Port and Migrant Health Nursing|Health at borders and on the move.|Port health;Yellow fever cards;Screening;Travel advice;Migrant care;Outbreak alerts;Law;Records

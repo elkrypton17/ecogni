@@ -1,0 +1,61 @@
+#M
+100|Introduction to Midwifery|With woman: history, role and scope.|What midwifery means;History in Ghana;Role of the midwife;Ethics;Woman-centred care;Teams;Laws;Career paths
+200|Anatomy and Physiology of Reproduction I|The body that makes and carries life.|Female pelvis;Pelvic floor;Uterus;Ovaries and hormones;Menstrual cycle;Male system;Breast;Conception
+200|Anatomy and Physiology of Reproduction II: The Fetus|How a baby grows.|Implantation;Placenta;Membranes and fluid;Fetal growth;Fetal circulation;Fetal skull;Cord;Multiple pregnancy basics
+200|Normal Pregnancy and Antenatal Care|Healthy pregnancies, well cared for.|Diagnosis of pregnancy;Body changes;First visit;Abdominal examination;Screening tests;Minor disorders;Birth plans;WHO contacts
+200|Normal Labour and Birth|Support birth and keep it safe.|Onset;First stage;Labour care guide;Pain relief;Second stage;Birth positions;Third stage;First hour
+200|Normal Puerperium|Care for the weeks after birth.|Body changes;Postnatal checks;Perineal care;Emotions;Breastfeeding;Danger signs;Family planning;Six-week visit
+200|Care of the Normal Newborn|A strong start.|Immediate care;Apgar score;Head-to-toe check;Warmth;Cord care;Eye and vitamin K care;Feeding;Going home
+200|Breastfeeding and Lactation|Help every mother succeed.|Anatomy of the breast;Benefits;Attachment;Positions;Common problems;Expressing;HIV and feeding;Working mothers
+200|Fetal Growth and Development|From embryo to term.|Timeline;Organs;Growth patterns;Teratogens;Fetal movement;Ultrasound basics;Growth restriction;Readiness for birth
+300|Complications of Early Pregnancy|When the first months go wrong.|Bleeding;Miscarriage;Ectopic pregnancy;Molar pregnancy;Hyperemesis;Comprehensive abortion care and law;Infection;Support after loss
+300|Hypertensive Disorders of Pregnancy|Spot it early, act fast.|Types;Measuring pressure;Pre-eclampsia;Severe signs;Eclampsia;Magnesium sulfate care;Timing birth;Follow-up
+300|Obstetric Haemorrhage|Bleeding that cannot wait.|Antepartum bleeding;Placenta praevia;Abruption;Postpartum bleeding;Uterine atony;Tears;Retained placenta;Team response
+300|Medical Disorders in Pregnancy|Two patients, one illness.|Anaemia;Sickle cell disease;Diabetes;Heart disease;Asthma;Epilepsy;Thyroid;Kidney disease
+300|Infections in Pregnancy|Protect mother and baby.|Malaria;HIV and prevention of transmission;Syphilis;Hepatitis B;Urinary infection;Group B streptococcus;TB;Viral infections
+300|Abnormal Labour|Recognise and refer in time.|Prolonged labour;Obstructed labour;Malposition;Malpresentation;Breech;Shoulder dystocia;Cord prolapse;Uterine rupture
+300|Emergency Obstetric and Newborn Care|Signal functions that save lives.|Readiness;Triage;Sepsis;Bleeding;Eclampsia;Assisted birth;Newborn resuscitation;Referral
+300|Abnormal Puerperium|Trouble after birth.|Sepsis;Secondary bleeding;Thrombosis;Mastitis;Wound breakdown;Mental illness;Bladder injury;Follow-up
+300|High-Risk Pregnancy Management|Extra care for extra risk.|Risk assessment;Previous caesarean;Twins;Teenage pregnancy;Older mothers;Grand multiparity;Growth problems;Referral plans
+300|The High-Risk Newborn|Babies who need more.|Asphyxia;Preterm birth;Low birth weight;Sepsis;Jaundice;Birth injury;Congenital problems;Referral
+300|Newborn Resuscitation|Breath in the golden minute.|Preparation;Assessment;Stimulation;Bag and mask;Chest compressions;Post-resuscitation care;Drills;When to stop
+300|Kangaroo Mother Care|Skin to skin saves lives.|Evidence;Positioning;Feeding;Monitoring;Family role;Ward set-up;Discharge;Follow-up
+300|Family Planning Methods and Counselling|Free, informed choice.|Counselling;Short-acting methods;Injectables;Implants;IUDs;Permanent methods;Emergency contraception;Myths
+300|Implant and IUD Insertion Skills|Prepare for supervised practice.|Eligibility;Counselling;Infection prevention;Implant steps;IUD steps;Removal;Complications;Records
+300|Community Midwifery|Care beyond the hospital.|CHPS midwife;Home visits;Birth preparedness;Working with TBAs;Referral;Male involvement;Outreach;Reports
+300|Respectful Maternity Care|Dignity in every birth.|Rights;Disrespect and abuse;Consent;Privacy;Companions;Culture;Changing practice;Measuring experience
+300|Gynaecological Conditions and STIs for Midwives|Women's health beyond birth.|History taking;Menstrual problems;Fibroids;Pelvic infection;STI management;Infertility;Fistula;Menopause
+300|Cervical Cancer Screening and Prevention|Prevent a preventable cancer.|HPV;Vaccination;VIA;HPV testing;Counselling;Treating lesions;Referral;Programme data
+300|Perinatal Mental Health|Mothers' minds matter.|Normal emotions;Baby blues;Depression;Anxiety;Psychosis;Screening;Support;Safety
+400|Advanced Midwifery Practice|Lead complex care.|Decision making;Leading emergencies;Assisted birth principles;Repair of tears;Induction;Fetal monitoring;Audit;Mentoring
+400|Midwifery and Perioperative Care|Care around caesarean birth.|Indications;Preparation;Theatre role;Spinal anaesthesia;Newborn at theatre;Recovery;Complications;Next birth
+300|Fetal Monitoring|Listen, record, respond.|Physiology;Intermittent listening;CTG basics;Normal patterns;Concerning patterns;Meconium;Response;Records
+300|Labour Care Guide and Partograph|Track labour and act in time.|Purpose;Setting up;Contractions;Descent and dilatation;Baby's wellbeing;Mother's wellbeing;Alerts;Practice charts
+300|Perineal Care and Repair|Prevent, assess, heal.|Anatomy;Prevention;Episiotomy;Degrees of tear;Repair principles;Pain relief;Aftercare;Severe tears referral
+300|Pharmacology for Midwives|Medicines in pregnancy, birth and after.|Drugs in pregnancy;Uterotonics;Magnesium sulfate;Antihypertensives;Antibiotics;Pain relief;Breastfeeding safety;Newborn medicines
+200|Nutrition in Pregnancy and Lactation|Eat well for two lives.|Needs;Iron and folic acid;Ghanaian meals;Weight gain;Food beliefs;Anaemia;Diabetes diet;Breastfeeding diet
+300|Ultrasound Basics for Midwives|What a scan can and cannot tell.|How it works;Safety;Dating;Position;Placenta;Multiple pregnancy;Limits;Referral
+300|Teenage Pregnancy: Care and Support|No judgement, better outcomes.|Causes;Risks;First contact;Antenatal care;School return;Violence screening;Contraception;Family work
+300|Male Involvement and Reproductive Health|Partners as part of care.|Why men matter;Barriers;Clinic changes;Male reproductive health;STIs;Infertility;Fatherhood;Campaigns
+300|Infertility: Assessment and Support|Hope with honest information.|Definitions;Causes in women;Causes in men;History;Tests;Treatment overview;Emotional care;Myths
+300|Bereavement Care after Baby Loss|Stay, listen, remember.|Types of loss;Giving the news;Seeing the baby;Memories;Body care;Lactation after loss;Next pregnancy;Caring for staff
+300|Childbirth Education|Classes that build confidence.|Planning;Labour explained;Breathing and movement;Partners;Pain choices;Newborn care;Breastfeeding;Evaluation
+300|Water, Sanitation and Hygiene in Maternity Units|Clean birth, safe birth.|Clean birth rules;Water;Hand hygiene;Cleaning;Instruments;Waste;Audits;Low-cost fixes
+400|Maternal and Perinatal Death Review|Learn from every death.|Why review;Three delays;Gathering facts;No-blame meetings;Classification;Action plans;Confidentiality;Follow-up
+400|Midwifery Education and Curriculum|Teach the next midwives.|Learning theory;Lesson design;Skills labs;Clinical teaching;Assessment;Curriculum;Mentorship;Evaluation
+400|Midwifery Management and Administration|Run a maternity unit.|Planning;Staffing;Supplies;Data;Quality;Conflict;Budgets;Leadership
+300|Essential Commodities and Supply Chain in Maternal Health|Never run out of what saves lives.|Lifesaving commodities;Forecasting;Ordering;Storage;Oxytocin cold chain;Stock cards;Emergencies;Reports
+400|Midwifery Research Project|Answer a question that matters to women.|Topic;Literature;Design;Tools;Ethics;Analysis;Writing;Defence
+400|Family-Centred Maternity Care Study|Follow one family and write it well.|Choosing a client;Consent;Antenatal visits;Labour record;Postnatal visits;Analysis;Write-up;Presentation
+400|Midwifery Seminar and Current Issues|Discuss what is changing.|Midwife-led care;Task sharing;Caesarean rates;Technology;Policy;Migration;Debate;Presentation
+200|Midwifery Practicum I: Antenatal Clinic|Prepare for clinic placement.|Orientation;Booking visit;Palpation;Fetal heart;Tests;Education;Records;Logbook
+300|Midwifery Practicum II: Labour Ward|Prepare for births.|Orientation;Admission;Labour care guide;Conducting birth;Third stage;Newborn care;Emergencies drill;Logbook
+300|Midwifery Practicum III: Postnatal and Neonatal|Prepare for postnatal and newborn units.|Postnatal checks;Breastfeeding help;Wound care;Newborn checks;NICU basics;Kangaroo care;Discharge;Logbook
+400|Midwifery Licensure Exam Preparation|Get ready for the council's exam.|Format;Study plan;Antenatal review;Labour review;Postnatal review;Newborn review;Family planning review;Mock questions
+400|Midwifery OSCE Preparation|Calm hands under pressure.|How OSCEs work;Palpation;Pelvic model;Birth on a model;Active third stage;Newborn resuscitation;Counselling;Mock circuit
+300|Obstetric Drills and Simulation|Practise before it is real.|Why drills;Bleeding drill;Eclampsia drill;Shoulder dystocia drill;Newborn drill;Breech drill;Debriefing;Running a drill
+300|Sexual and Reproductive Health Rights|Rights in daily practice.|Rights framework;Law in Ghana;Consent;Adolescents;Disability;Violence;Conscience and duty;Advocacy
+300|Female Genital Mutilation: Prevention and Care|Protect girls, care for women.|What it is;Types;Consequences;Law;Pregnancy care;Birth care;Prevention;Counselling
+300|Obstetric Fistula: Prevention and Care|End a preventable injury.|Causes;Signs;Catheter care;Referral;Surgery overview;Reintegration;Prevention;Campaigns
+200|Preconception Care|Health before pregnancy.|Why it matters;History;Chronic illness;Folic acid;Sickle cell testing;Vaccines;Lifestyle;Planning
+300|Induction and Augmentation of Labour|When and how labour is helped.|Indications;Assessing the cervix;Methods;Oxytocin safety;Monitoring;Risks;Consent;When to stop
